@@ -29,6 +29,8 @@ MAX_BODY = 60000  # GitHub issue bodies are capped at 65536 characters
 CATALOG_ONLY_DAYS = 14
 FEED_DAYS = 14  # days with news kept in feed.json; each day also has its own file
 LICENSE = {"name": "CC-BY-4.0", "url": "https://creativecommons.org/licenses/by/4.0/"}
+# The parts of a device's picture copied to the feed; src is relative to SITE.
+IMAGE_KEYS = ("src", "style", "credit", "license", "source_url")
 
 
 def load_catalog(source, etag=None):
@@ -79,6 +81,7 @@ def index_catalog(catalog):
         dev_id = dev.get("id")
         if not dev_id:
             continue
+        image = dev.get("image") or {}
         devices[dev_id] = {
             "name": dev.get("name") or dev_id,
             "manufacturer": dev.get("manufacturer") or "",
@@ -86,6 +89,7 @@ def index_catalog(catalog):
             "category": dev.get("category") or "",
             "tagline": dev.get("tagline") or "",
             "url": absolute(dev.get("url")),
+            "image": {k: image.get(k) for k in IMAGE_KEYS} if image.get("src") else None,
             "entries": [f.get("name") or f.get("slug") or "?" for f in dev.get("firmwares", [])],
         }
         for fw in dev.get("firmwares", []):
@@ -335,12 +339,20 @@ def render(new_devices, new_entries, new_versions, hidden, untagged, devices, fi
 
 def device_ref(dev_id, devices):
     dev = devices.get(dev_id)
-    return {
+    if not dev:  # an entry can name a device the catalog does not list
+        return {"id": dev_id, "name": dev_id, "manufacturer": None, "manufacturer_slug": None,
+                "url": None, "category": None}
+    ref = {
         "id": dev_id,
-        "name": full_name(dev) if dev else dev_id,
-        "manufacturer": (dev["manufacturer"] or None) if dev else None,
-        "manufacturer_slug": (dev["manufacturer_slug"] or None) if dev else None,
+        "name": full_name(dev),
+        "manufacturer": dev["manufacturer"] or None,
+        "manufacturer_slug": dev["manufacturer_slug"] or None,
+        "url": dev["url"],
+        "category": dev["category"] or None,
     }
+    if dev["image"]:
+        ref["image"] = dev["image"]
+    return ref
 
 
 def entry_fields(fw_id, fw, devices):
@@ -370,8 +382,6 @@ def day_record(day, new_devices, new_entries, new_versions, hidden, untagged, de
     return {
         "date": day.isoformat(),
         "devices": [device_ref(d, devices) | {
-            "url": devices[d]["url"],
-            "category": devices[d]["category"] or None,
             "tagline": short(devices[d]["tagline"]) if devices[d]["tagline"] else None,
             "entries": devices[d]["entries"],
         } for d in new_devices],
