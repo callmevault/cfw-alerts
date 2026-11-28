@@ -8,6 +8,13 @@
    "manufacturer_slug": "moog-music",
    "url": "https://altstrument.org/devices/moog-memorymoog",
    "category": "synth",
+   "image": {
+    "src": "/images/devices/moog-memorymoog.webp",
+    "style": "photo",
+    "credit": "Photo: Andrés Galeotti, via Wikimedia Commons",
+    "license": "CC-BY-4.0",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Memorymoog_(clip)_-_La_Siesta_del_Fauno_Estudio-Laboratorio_(2016-07-05_18.38.58_by_Andr%C3%A9s_Galeotti).jpg"
+   },
    "tagline": "Six-voice analog polysynth with 18 oscillators and patch memory, made from 1982 to 1985",
    "entries": [
     "+EF firmware"
@@ -39,7 +46,9 @@
      "id": "designburg-vibe-fm-mk1",
      "name": "Designburg VIBE FM Mk1",
      "manufacturer": "Designburg",
-     "manufacturer_slug": "designburg"
+     "manufacturer_slug": "designburg",
+     "url": "https://altstrument.org/devices/designburg-vibe-fm-mk1",
+     "category": "synth"
     }
    ],
    "summary": "Hard techno drum machine built with the VIBE FM SDK: a synthesised kick designer with seven presets, a rumble made from the kick, hats, clap and a 16-step sequencer; no samples. It runs in the VIBE FM player and plugin…",
@@ -71,7 +80,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "FM workstation for the FM-1, derived from h1: ten synth and drum engines with eight algorithms each, eight effects, a four-track tape with knob automation, a mixer, Riff and Shake sequencers and chord memory.",
@@ -103,7 +121,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Groovebox firmware for the FM-1 derived from LOOM-8, with five project slots, per-track generator, evolver and Turing functions, Knit and Jacquard engines with a chorus, and Italian-language offline tools for backup, so…",
@@ -135,7 +162,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "One-finger chord player for the FM-1 with 17 song sets, a scale-matched melody on the white keys, drum styles, a 4-bar looper and a runner game that scores your playing. Rights warning: the song sets use the chords of c…",
@@ -169,7 +205,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Chord synth for the FM-1, a port of the Chordism Schwung module: each key plays a four-voice chord with morphing levels and pans, FM, a pressure-controlled filter, lo-fi, delay, plate reverb and an arpeggiator.",
@@ -199,7 +244,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "FL Studio plugin (VST3 and AU, macOS) with a four-track MIDI step sequencer and a live editor for an FM-1 running SLOOP: pattern, sounds, sample upload, MIDI map and two-way clock.",
@@ -227,7 +281,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Fan-made Korg Poly-800 for the FM-1 with its 64 factory programs plus 64 user slots, Poly-800 style editing, chorus and a 256-note step sequencer, and an added phaser, tape echo, high-pass and MIDI clock in. Rights warn…",
@@ -254,7 +317,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Browser player that runs FM-1 community firmware on an on-screen panel, with a searchable library of firmware from The Firmware Hub, original .fwsc packages on an FM-1 chip emulator and .rfm1 builds on a simulator, and…",
@@ -285,7 +357,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Four-operator FM synth for the FM-1 inspired by the Yamaha Reface DX: 33 sounds, twelve algorithms, up to eight adaptive voices, two of seven effects and Reface-style SysEx, with a browser emulator.",
@@ -316,7 +397,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Four-track groovebox for the FM-1: a 909 or 808 drum track, three mono, poly or sampler tracks, a 64-step sequencer with 16 patterns, a scene grid, a 303 pattern generator and per-track stems over USB.",
@@ -347,7 +437,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Beat composer for the FM-1 after the workflow of Limelite: five synthesised drum and tone voices, a three-lane sequence in four patterns, looping side lanes, 127 remix variations, an XY effect with recorded motion and a…",
@@ -377,7 +476,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Bass-line firmware for the FM-1: the KO genre engine narrowed to bass, with Acid, Sub, Reese, FM, Fold and Sync eras, LINE presets with user plates, and tempo and clock tools.",
@@ -405,7 +513,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "GitHub Pages browser player and Web MIDI installer for the KO firmwares: runs each of the fifteen as WebAssembly with an on-screen FM-1 and installs its package on a connected unit from Chrome or Edge.",
@@ -435,7 +552,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Twelve genre firmwares for the FM-1 built on one shared engine and Dinghy: DUB, HOUSE, HVYPSY, JAZZ, IDM, HIPHOP, POP, FUNK, TECHNO, TRIPHOP, SOUL and XCRASH, each with its own plates and installed as its own package.",
@@ -465,7 +591,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Work-in-progress synth and sequencer firmware for the FM-1 with its own engine, banks, preset-like patches and a new sequencer with recording; the README says it has run only in the simulator and emulator, not on hardwa…",
@@ -495,7 +630,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Drum firmware for the FM-1 with sixteen synthesised drum voices, eleven performance pads, groove plates across kit eras and its own sequencer and store; it is not one of the genre packs.",
@@ -524,7 +668,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Experimental fork of the Android app LOOM Groovebox that uses an FM-1 running Windjammer as its controller, display and USB audio output, with the eight LOOM tracks selectable from the FM-1.",
@@ -555,7 +708,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Eight-track groovebox for the FM-1 derived from Skiff and Felucca, with 448 presets sorted by family, a 64-step sequencer with SONG, scenes and PERFORM modes, a 4-band EQ per track and a stereo master stage.",
@@ -585,7 +747,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Six-track groovebox for the FM-1 derived from Skiff and Felucca, adding a wavetable engine, a two-page clips mode, round knob displays and a master level meter.",
@@ -614,7 +785,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "summary": "Wavetable synth for the FM-1 built on Dinghy: three oscillators per voice, two filters, four envelopes, a modulation matrix, effects and a step arpeggiator with its own pattern for every patch.",
@@ -644,7 +824,16 @@
      "id": "m-vave-smk-37",
      "name": "M-VAVE SMK-37 Pro / Elite",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-smk-37",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-smk-37.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+     }
     }
    ],
    "summary": "Standalone OB-6-inspired polysynth for the SMK-37 Pro: six voices, two oscillators, a state-variable filter, the front panel's 12 knobs, patch memory, an arpeggiator and clock, distortion and a step sequencer.",
@@ -678,7 +867,16 @@
      "id": "m5stack-tab5",
      "name": "M5Stack Tab5",
      "manufacturer": "M5Stack",
-     "manufacturer_slug": "m5stack"
+     "manufacturer_slug": "m5stack",
+     "url": "https://altstrument.org/devices/m5stack-tab5",
+     "category": "handheld",
+     "image": {
+      "src": "/images/devices/m5stack-tab5.webp",
+      "style": "photo",
+      "credit": "M5Stack",
+      "license": "manufacturer product image",
+      "source_url": "https://docs.m5stack.com/en/core/Tab5"
+     }
     }
    ],
    "summary": "Port of the SLOOP groovebox engine to the Tab5 with a touchscreen UI and Tab5 Keyboard input, in development on the dev branch of the repository, with a planned companion mode for an FM-1 over USB.",
@@ -708,19 +906,46 @@
      "id": "sonicware-cydrums",
      "name": "Sonicware CyDrums",
      "manufacturer": "Sonicware",
-     "manufacturer_slug": "sonicware"
+     "manufacturer_slug": "sonicware",
+     "url": "https://altstrument.org/devices/sonicware-cydrums",
+     "category": "drum-machine",
+     "image": {
+      "src": "/images/devices/sonicware-cydrums.webp",
+      "style": "photo",
+      "credit": "Sonicware",
+      "license": "manufacturer product image",
+      "source_url": "https://sonicware.jp/pages/cydrums"
+     }
     },
     {
      "id": "sonicware-lofi-12-xt",
      "name": "Sonicware Lofi-12 XT",
      "manufacturer": "Sonicware",
-     "manufacturer_slug": "sonicware"
+     "manufacturer_slug": "sonicware",
+     "url": "https://altstrument.org/devices/sonicware-lofi-12-xt",
+     "category": "sampler",
+     "image": {
+      "src": "/images/devices/sonicware-lofi-12-xt.webp",
+      "style": "photo",
+      "credit": "Sonicware",
+      "license": "manufacturer product image",
+      "source_url": "https://sonicware.jp/pages/lofi12xt"
+     }
     },
     {
      "id": "sonicware-smpltrek",
      "name": "Sonicware SmplTrek",
      "manufacturer": "Sonicware",
-     "manufacturer_slug": "sonicware"
+     "manufacturer_slug": "sonicware",
+     "url": "https://altstrument.org/devices/sonicware-smpltrek",
+     "category": "sampler",
+     "image": {
+      "src": "/images/devices/sonicware-smpltrek.webp",
+      "style": "photo",
+      "credit": "Sonicware",
+      "license": "manufacturer product image",
+      "source_url": "https://sonicware.jp/pages/smpltrek"
+     }
     }
    ],
    "summary": "Unofficial replacement firmware for the SmplTrek that runs apps written in C++ from the SD card, with a DSP library, file, MIDI and clock services and a synth example. Update files are also built for the Lofi-12 XT and…",
@@ -750,7 +975,16 @@
      "id": "1010music-bitbox-micro",
      "name": "1010music Bitbox Micro",
      "manufacturer": "1010music",
-     "manufacturer_slug": "1010music"
+     "manufacturer_slug": "1010music",
+     "url": "https://altstrument.org/devices/1010music-bitbox-micro",
+     "category": "eurorack",
+     "image": {
+      "src": "/images/devices/1010music-bitbox-micro.jpg",
+      "style": "photo",
+      "credit": "1010music",
+      "license": "manufacturer product image",
+      "source_url": "https://1010music.com/product/bitbox-micro"
+     }
     }
    ],
    "releases": [
@@ -787,7 +1021,16 @@
      "id": "ableton-move",
      "name": "Ableton Move",
      "manufacturer": "Ableton",
-     "manufacturer_slug": "ableton"
+     "manufacturer_slug": "ableton",
+     "url": "https://altstrument.org/devices/ableton-move",
+     "category": "groovebox",
+     "image": {
+      "src": "/images/devices/ableton-move.jpg",
+      "style": "photo",
+      "credit": "Ableton",
+      "license": "manufacturer product image",
+      "source_url": "https://www.ableton.com/en/move/"
+     }
     }
    ],
    "releases": [
@@ -820,7 +1063,16 @@
      "id": "ableton-move",
      "name": "Ableton Move",
      "manufacturer": "Ableton",
-     "manufacturer_slug": "ableton"
+     "manufacturer_slug": "ableton",
+     "url": "https://altstrument.org/devices/ableton-move",
+     "category": "groovebox",
+     "image": {
+      "src": "/images/devices/ableton-move.jpg",
+      "style": "photo",
+      "credit": "Ableton",
+      "license": "manufacturer product image",
+      "source_url": "https://www.ableton.com/en/move/"
+     }
     }
    ],
    "releases": [
@@ -849,7 +1101,16 @@
      "id": "akai-mpc-live",
      "name": "Akai Professional MPC Live / Live II / X / One / Key 61",
      "manufacturer": "Akai Professional",
-     "manufacturer_slug": "akai-professional"
+     "manufacturer_slug": "akai-professional",
+     "url": "https://altstrument.org/devices/akai-mpc-live",
+     "category": "sampler",
+     "image": {
+      "src": "/images/devices/akai-mpc-live.jpg",
+      "style": "photo",
+      "credit": "Akai Professional",
+      "license": "manufacturer product image",
+      "source_url": "https://www.akaipro.com/mpc-live-2/"
+     }
     }
    ],
    "releases": [
@@ -881,7 +1142,16 @@
      "id": "akai-mpc-sample",
      "name": "Akai Professional MPC Sample",
      "manufacturer": "Akai Professional",
-     "manufacturer_slug": "akai-professional"
+     "manufacturer_slug": "akai-professional",
+     "url": "https://altstrument.org/devices/akai-mpc-sample",
+     "category": "sampler",
+     "image": {
+      "src": "/images/devices/akai-mpc-sample.webp",
+      "style": "photo",
+      "credit": "Akai Professional",
+      "license": "manufacturer product image",
+      "source_url": "https://www.akaipro.com/mpc-sample"
+     }
     }
    ],
    "releases": [
@@ -917,7 +1187,16 @@
      "id": "akai-mpc2000",
      "name": "Akai Professional MPC2000 / 2000XL",
      "manufacturer": "Akai Professional",
-     "manufacturer_slug": "akai-professional"
+     "manufacturer_slug": "akai-professional",
+     "url": "https://altstrument.org/devices/akai-mpc2000",
+     "category": "sampler",
+     "image": {
+      "src": "/images/devices/akai-mpc2000.webp",
+      "style": "photo",
+      "credit": "Akai Professional",
+      "license": "manufacturer product image",
+      "source_url": "https://web.archive.org/web/20080317222146/http://www.akaipro.com:80/mpc2000xl"
+     }
     }
    ],
    "releases": [
@@ -951,7 +1230,16 @@
      "id": "bastl-instruments-citadel",
      "name": "Bastl Instruments Citadel",
      "manufacturer": "Bastl Instruments",
-     "manufacturer_slug": "bastl-instruments"
+     "manufacturer_slug": "bastl-instruments",
+     "url": "https://altstrument.org/devices/bastl-instruments-citadel",
+     "category": "eurorack",
+     "image": {
+      "src": "/images/devices/bastl-instruments-citadel.webp",
+      "style": "photo",
+      "credit": "Bastl Instruments",
+      "license": "manufacturer product image",
+      "source_url": "https://bastl-instruments.com/eurorack/modules/citadel-alchemist"
+     }
     }
    ],
    "releases": [
@@ -991,7 +1279,9 @@
      "id": "designburg-vibe-fm-mk1",
      "name": "Designburg VIBE FM Mk1",
      "manufacturer": "Designburg",
-     "manufacturer_slug": "designburg"
+     "manufacturer_slug": "designburg",
+     "url": "https://altstrument.org/devices/designburg-vibe-fm-mk1",
+     "category": "synth"
     }
    ],
    "releases": [
@@ -1071,7 +1361,16 @@
      "id": "electrosmith-daisy-patch",
      "name": "Electrosmith Daisy Patch / Pod / Patch.init()",
      "manufacturer": "Electrosmith",
-     "manufacturer_slug": "electrosmith"
+     "manufacturer_slug": "electrosmith",
+     "url": "https://altstrument.org/devices/electrosmith-daisy-patch",
+     "category": "eurorack",
+     "image": {
+      "src": "/images/devices/electrosmith-daisy-patch.jpg",
+      "style": "photo",
+      "credit": "Electrosmith",
+      "license": "manufacturer product image",
+      "source_url": "https://daisy.audio/products/patch-init"
+     }
     }
    ],
    "releases": [
@@ -1101,7 +1400,16 @@
      "id": "erica-synths-perkons-hd-01",
      "name": "Erica Synths Pērkons HD-01",
      "manufacturer": "Erica Synths",
-     "manufacturer_slug": "erica-synths"
+     "manufacturer_slug": "erica-synths",
+     "url": "https://altstrument.org/devices/erica-synths-perkons-hd-01",
+     "category": "drum-machine",
+     "image": {
+      "src": "/images/devices/erica-synths-perkons-hd-01.webp",
+      "style": "photo",
+      "credit": "Erica Synths",
+      "license": "manufacturer product image",
+      "source_url": "https://www.ericasynths.lv/perkons-hd-01-black-2520/"
+     }
     }
    ],
    "releases": [
@@ -1135,7 +1443,16 @@
      "id": "expert-sleepers-disting-nt",
      "name": "Expert Sleepers disting NT",
      "manufacturer": "Expert Sleepers",
-     "manufacturer_slug": "expert-sleepers"
+     "manufacturer_slug": "expert-sleepers",
+     "url": "https://altstrument.org/devices/expert-sleepers-disting-nt",
+     "category": "eurorack",
+     "image": {
+      "src": "/images/devices/expert-sleepers-disting-nt.jpg",
+      "style": "photo",
+      "credit": "Expert Sleepers",
+      "license": "manufacturer product image",
+      "source_url": "https://www.expert-sleepers.co.uk/distingNT.html"
+     }
     }
    ],
    "releases": [
@@ -1176,7 +1493,16 @@
      "id": "korg-electribe-2",
      "name": "Korg Electribe 2 / 2 Sampler",
      "manufacturer": "Korg",
-     "manufacturer_slug": "korg"
+     "manufacturer_slug": "korg",
+     "url": "https://altstrument.org/devices/korg-electribe-2",
+     "category": "groovebox",
+     "image": {
+      "src": "/images/devices/korg-electribe-2.png",
+      "style": "photo",
+      "credit": "Korg",
+      "license": "manufacturer product image",
+      "source_url": "https://www.korg.com/us/products/dj/electribe_sampler/"
+     }
     }
    ],
    "releases": [
@@ -1205,7 +1531,16 @@
      "id": "m-vave-chocolate",
      "name": "M-VAVE Chocolate / Chocolate Plus",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-chocolate",
+     "category": "foot-controller",
+     "image": {
+      "src": "/images/devices/m-vave-chocolate.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=chocolate"
+     }
     }
    ],
    "releases": [
@@ -1262,7 +1597,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1294,7 +1638,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1329,7 +1682,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1362,7 +1724,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1415,7 +1786,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1449,7 +1829,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1490,7 +1879,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1525,7 +1923,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1561,7 +1968,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1596,7 +2012,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1639,7 +2064,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1670,13 +2104,31 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     },
     {
      "id": "m-vave-smk-37",
      "name": "M-VAVE SMK-37 Pro / Elite",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-smk-37",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-smk-37.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+     }
     }
    ],
    "releases": [
@@ -1715,7 +2167,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1760,7 +2221,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1790,7 +2260,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1821,7 +2300,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1852,7 +2340,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1884,7 +2381,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1918,7 +2424,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1955,7 +2470,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -1987,7 +2511,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2019,7 +2552,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2055,7 +2597,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2090,13 +2641,31 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     },
     {
      "id": "m-vave-smk-37",
      "name": "M-VAVE SMK-37 Pro / Elite",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-smk-37",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-smk-37.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+     }
     }
    ],
    "releases": [
@@ -2130,7 +2699,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2161,13 +2739,31 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     },
     {
      "id": "m-vave-smk-37",
      "name": "M-VAVE SMK-37 Pro / Elite",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-smk-37",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-smk-37.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+     }
     }
    ],
    "releases": [
@@ -2202,7 +2798,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2239,7 +2844,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2274,7 +2888,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2307,7 +2930,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2341,7 +2973,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2375,7 +3016,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2408,7 +3058,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2442,13 +3101,31 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     },
     {
      "id": "m-vave-smk-37",
      "name": "M-VAVE SMK-37 Pro / Elite",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-smk-37",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-smk-37.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+     }
     }
    ],
    "releases": [
@@ -2485,7 +3162,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2518,7 +3204,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2559,7 +3254,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2594,7 +3298,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2642,7 +3355,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2677,7 +3399,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2717,7 +3448,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2753,7 +3493,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2789,7 +3538,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2833,7 +3591,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2867,7 +3634,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2904,7 +3680,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2938,7 +3723,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -2971,7 +3765,16 @@
      "id": "m-vave-fm-1",
      "name": "M-VAVE FM-1",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     }
     }
    ],
    "releases": [
@@ -3004,7 +3807,16 @@
      "id": "m-vave-pocket-amp",
      "name": "M-VAVE Pocket AMP",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-pocket-amp",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/m-vave-pocket-amp.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=pocket-amp"
+     }
     }
    ],
    "releases": [
@@ -3034,7 +3846,16 @@
      "id": "m-vave-smk-37",
      "name": "M-VAVE SMK-37 Pro / Elite",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-smk-37",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-smk-37.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+     }
     }
    ],
    "releases": [
@@ -3066,7 +3887,16 @@
      "id": "m-vave-smk-37",
      "name": "M-VAVE SMK-37 Pro / Elite",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-smk-37",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-smk-37.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+     }
     }
    ],
    "releases": [
@@ -3101,7 +3931,16 @@
      "id": "m-vave-smk-37",
      "name": "M-VAVE SMK-37 Pro / Elite",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-smk-37",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-smk-37.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+     }
     }
    ],
    "releases": [
@@ -3139,7 +3978,16 @@
      "id": "m-vave-smk-37",
      "name": "M-VAVE SMK-37 Pro / Elite",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-smk-37",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-smk-37.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+     }
     }
    ],
    "releases": [
@@ -3178,19 +4026,46 @@
      "id": "m-vave-blackbox",
      "name": "M-VAVE Blackbox",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-blackbox",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/m-vave-blackbox.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=annblack-box"
+     }
     },
     {
      "id": "m-vave-tank-b",
      "name": "M-VAVE Tank-B",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-tank-b",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/m-vave-tank-b.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=tank-b"
+     }
     },
     {
      "id": "m-vave-tank-g",
      "name": "M-VAVE Tank-G",
      "manufacturer": "M-VAVE",
-     "manufacturer_slug": "m-vave"
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-tank-g",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/m-vave-tank-g.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=tank-g"
+     }
     }
    ],
    "releases": [
@@ -3220,7 +4095,16 @@
      "id": "mutable-instruments-beads",
      "name": "Mutable Instruments Beads",
      "manufacturer": "Mutable Instruments",
-     "manufacturer_slug": "mutable-instruments"
+     "manufacturer_slug": "mutable-instruments",
+     "url": "https://altstrument.org/devices/mutable-instruments-beads",
+     "category": "eurorack",
+     "image": {
+      "src": "/images/devices/mutable-instruments-beads.jpg",
+      "style": "photo",
+      "credit": "Mutable Instruments",
+      "license": "manufacturer product image",
+      "source_url": "https://pichenettes.github.io/mutable-instruments-documentation/modules/beads/"
+     }
     }
    ],
    "releases": [
@@ -3253,7 +4137,16 @@
      "id": "mutable-instruments-rings",
      "name": "Mutable Instruments Rings",
      "manufacturer": "Mutable Instruments",
-     "manufacturer_slug": "mutable-instruments"
+     "manufacturer_slug": "mutable-instruments",
+     "url": "https://altstrument.org/devices/mutable-instruments-rings",
+     "category": "eurorack",
+     "image": {
+      "src": "/images/devices/mutable-instruments-rings.jpg",
+      "style": "photo",
+      "credit": "Mutable Instruments",
+      "license": "manufacturer product image",
+      "source_url": "https://pichenettes.github.io/mutable-instruments-documentation/modules/rings/"
+     }
     }
    ],
    "releases": [
@@ -3291,7 +4184,16 @@
      "id": "polyend-tracker-plus",
      "name": "Polyend Tracker+",
      "manufacturer": "Polyend",
-     "manufacturer_slug": "polyend"
+     "manufacturer_slug": "polyend",
+     "url": "https://altstrument.org/devices/polyend-tracker-plus",
+     "category": "groovebox",
+     "image": {
+      "src": "/images/devices/polyend-tracker-plus.webp",
+      "style": "photo",
+      "credit": "Polyend",
+      "license": "manufacturer product image",
+      "source_url": "https://polyend.com/tracker-plus/"
+     }
     }
    ],
    "releases": [
@@ -3322,13 +4224,17 @@
      "id": "miyoo-miyoo-mini",
      "name": "Miyoo Mini",
      "manufacturer": "Miyoo",
-     "manufacturer_slug": "miyoo"
+     "manufacturer_slug": "miyoo",
+     "url": "https://altstrument.org/devices/miyoo-miyoo-mini",
+     "category": "handheld"
     },
     {
      "id": "portmaster-compatible-handhelds",
      "name": "PortMaster PortMaster-compatible handhelds",
      "manufacturer": "PortMaster",
-     "manufacturer_slug": "portmaster"
+     "manufacturer_slug": "portmaster",
+     "url": "https://altstrument.org/devices/portmaster-compatible-handhelds",
+     "category": "handheld"
     }
    ],
    "releases": [
@@ -3363,7 +4269,9 @@
      "id": "roland-d-70",
      "name": "Roland D-70",
      "manufacturer": "Roland",
-     "manufacturer_slug": "roland"
+     "manufacturer_slug": "roland",
+     "url": "https://altstrument.org/devices/roland-d-70",
+     "category": "synth"
     }
    ],
    "releases": [
@@ -3397,7 +4305,16 @@
      "id": "synthstrom-deluge",
      "name": "Synthstrom Audible Deluge",
      "manufacturer": "Synthstrom Audible",
-     "manufacturer_slug": "synthstrom-audible"
+     "manufacturer_slug": "synthstrom-audible",
+     "url": "https://altstrument.org/devices/synthstrom-deluge",
+     "category": "groovebox",
+     "image": {
+      "src": "/images/devices/synthstrom-deluge.jpg",
+      "style": "photo",
+      "credit": "Synthstrom Audible",
+      "license": "manufacturer product image",
+      "source_url": "https://synthstrom.com/product/deluge/"
+     }
     }
    ],
    "releases": [
@@ -3445,13 +4362,31 @@
      "id": "valeton-gp-200",
      "name": "Valeton GP-200",
      "manufacturer": "Valeton",
-     "manufacturer_slug": "valeton"
+     "manufacturer_slug": "valeton",
+     "url": "https://altstrument.org/devices/valeton-gp-200",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/valeton-gp-200.webp",
+      "style": "photo",
+      "credit": "Valeton",
+      "license": "manufacturer product image",
+      "source_url": "https://www.valeton.net/product/gp-200/"
+     }
     },
     {
      "id": "valeton-gp-200lt",
      "name": "Valeton GP-200LT",
      "manufacturer": "Valeton",
-     "manufacturer_slug": "valeton"
+     "manufacturer_slug": "valeton",
+     "url": "https://altstrument.org/devices/valeton-gp-200lt",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/valeton-gp-200lt.webp",
+      "style": "photo",
+      "credit": "Valeton",
+      "license": "manufacturer product image",
+      "source_url": "https://www.valeton.net/product/gp-200lt/"
+     }
     }
    ],
    "releases": [
@@ -3485,7 +4420,16 @@
      "id": "valeton-gp-5",
      "name": "Valeton GP-5",
      "manufacturer": "Valeton",
-     "manufacturer_slug": "valeton"
+     "manufacturer_slug": "valeton",
+     "url": "https://altstrument.org/devices/valeton-gp-5",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/valeton-gp-5.webp",
+      "style": "photo",
+      "credit": "Valeton",
+      "license": "manufacturer product image",
+      "source_url": "https://www.valeton.net/product/gp-5/"
+     }
     }
    ],
    "releases": [
@@ -3517,7 +4461,16 @@
      "id": "valeton-gp-5",
      "name": "Valeton GP-5",
      "manufacturer": "Valeton",
-     "manufacturer_slug": "valeton"
+     "manufacturer_slug": "valeton",
+     "url": "https://altstrument.org/devices/valeton-gp-5",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/valeton-gp-5.webp",
+      "style": "photo",
+      "credit": "Valeton",
+      "license": "manufacturer product image",
+      "source_url": "https://www.valeton.net/product/gp-5/"
+     }
     }
    ],
    "releases": [
@@ -3556,7 +4509,16 @@
      "id": "valeton-gp-5",
      "name": "Valeton GP-5",
      "manufacturer": "Valeton",
-     "manufacturer_slug": "valeton"
+     "manufacturer_slug": "valeton",
+     "url": "https://altstrument.org/devices/valeton-gp-5",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/valeton-gp-5.webp",
+      "style": "photo",
+      "credit": "Valeton",
+      "license": "manufacturer product image",
+      "source_url": "https://www.valeton.net/product/gp-5/"
+     }
     }
    ],
    "releases": [
@@ -3590,7 +4552,16 @@
      "id": "valeton-gp-5",
      "name": "Valeton GP-5",
      "manufacturer": "Valeton",
-     "manufacturer_slug": "valeton"
+     "manufacturer_slug": "valeton",
+     "url": "https://altstrument.org/devices/valeton-gp-5",
+     "category": "pedal",
+     "image": {
+      "src": "/images/devices/valeton-gp-5.webp",
+      "style": "photo",
+      "credit": "Valeton",
+      "license": "manufacturer product image",
+      "source_url": "https://www.valeton.net/product/gp-5/"
+     }
     }
    ],
    "releases": [
