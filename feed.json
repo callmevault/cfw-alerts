@@ -2,7 +2,7 @@
  "version": 1,
  "title": "CFW digest",
  "description": "New custom firmware, tools and releases for music hardware, from the altstrument.org catalog.",
- "updated": "2026-11-29T22:55:26Z",
+ "updated": "2026-12-01T07:20:12Z",
  "source": {
   "name": "altstrument.org",
   "url": "https://altstrument.org",
@@ -12,6 +12,7 @@
  "attribution": "Data from altstrument.org, CC-BY-4.0. Summaries and release notes are shortened.",
  "repository": "https://github.com/callmevault/cfw-alerts",
  "archive": [
+  "2026-11-30",
   "2026-11-29",
   "2026-11-28",
   "2026-11-27",
@@ -24,6 +25,3320 @@
   "2026-11-20"
  ],
  "days": [
+  {
+   "date": "2026-11-30",
+   "devices": [
+    {
+     "id": "akai-s700-x7000",
+     "name": "Akai Professional S700 / X7000",
+     "manufacturer": "Akai Professional",
+     "manufacturer_slug": "akai-professional",
+     "url": "https://altstrument.org/devices/akai-s700-x7000",
+     "category": "sampler",
+     "tagline": "12-bit sampler from 1986, as the 61-key X7000 and the rack-mount S700",
+     "entries": [
+      "Axs7"
+     ]
+    }
+   ],
+   "entries": [
+    {
+     "id": "akai-s700-x7000/axs7",
+     "name": "Axs7",
+     "url": "https://altstrument.org/firmware/akai-s700-x7000/axs7",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "editor",
+      "sampler",
+      "sample-transfer",
+      "sysex",
+      "web-midi",
+      "web",
+      "rust"
+     ],
+     "devices": [
+      {
+       "id": "akai-s700-x7000",
+       "name": "Akai Professional S700 / X7000",
+       "manufacturer": "Akai Professional",
+       "manufacturer_slug": "akai-professional",
+       "url": "https://altstrument.org/devices/akai-s700-x7000",
+       "category": "sampler"
+      },
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Browser sample editor for the Akai S700 and X7000 that sends and fetches samples and their settings over Web MIDI, edits them, reads Quick Disk images, and builds sample banks for the SM-87 firmware on the M-VAVE FM-1.",
+     "latest": "v0.1.15",
+     "first_release": "2026-11-25",
+     "new_in_catalog": false
+    },
+    {
+     "id": "line-6-hx-stomp-xl/stomp-dxl",
+     "name": "Stomp DXL",
+     "url": "https://altstrument.org/firmware/line-6-hx-stomp-xl/stomp-dxl",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "nam",
+      "amp-modeling",
+      "patch",
+      "footswitch",
+      "snapshots",
+      "performance"
+     ],
+     "devices": [
+      {
+       "id": "line-6-hx-stomp-xl",
+       "name": "Line 6 HX Stomp XL",
+       "manufacturer": "Line 6",
+       "manufacturer_slug": "line-6",
+       "url": "https://altstrument.org/devices/line-6-hx-stomp-xl",
+       "category": "pedal",
+       "image": {
+        "src": "/images/devices/line-6-hx-stomp-xl.webp",
+        "style": "photo",
+        "credit": "Line 6",
+        "license": "manufacturer product image",
+        "source_url": "https://line6.com/hx-stomp-xl/"
+       }
+      }
+     ],
+     "summary": "A browser or Python patcher that builds HX Stomp XL firmware 3.80.0 with MODE and TAP as extra footswitches, eight snapshots, a new Home screen, NAM A2 Lite and HXtra's DSP meter, metronome and BPM display, from your ow…",
+     "latest": "1.0",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/bark-ep",
+     "name": "Bark EP",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/bark-ep",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "fork",
+      "synth-engine",
+      "physical-modeling",
+      "fx",
+      "sequencer",
+      "arpeggiator",
+      "chords",
+      "scales",
+      "midi",
+      "emulator"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      },
+      {
+       "id": "m-vave-smk-37",
+       "name": "M-VAVE SMK-37 Pro / Elite",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-smk-37",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-smk-37.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+       }
+      }
+     ],
+     "summary": "Fork of Frodhes that adds physically modelled Wurlitzer 140B and 200A reeds, recalibrated Rhodes bark, stereo effects and a six-point velocity curve editor, with date-numbered builds for the FM-1, SMK-37 and Akai MPC.",
+     "latest": "20261129.1",
+     "first_release": "2026-11-23",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/breakage",
+     "name": "Breakage",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/breakage",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "groovebox",
+      "sampler",
+      "drums",
+      "jungle",
+      "sequencer",
+      "bass",
+      "effects"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Four-part drum and bass and jungle groovebox for the FM-1: sixteen breaks with slice variations, basslines, FX patterns and dub chord stabs, with mixer, effects and scenes. Loads a break bank you supply.",
+     "latest": "0.9.0",
+     "first_release": "2026-11-29",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/chip-fm1",
+     "name": "CHiP-FM1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/chip-fm1",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "chiptune",
+      "drums",
+      "groovebox",
+      "sequencer",
+      "synth-engine",
+      "fx",
+      "midi",
+      "usb-audio",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "DWNLO fork that replaces its analogue-modelled parts with 8-bit sound-chip voices: a chiptune drum kit, a Game Boy style kit, a SID-style bass and lead, an AdLib-style FM voice and a tracker-arpeggio pluck.",
+     "latest": "main @ 0c50208",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/clepsydra",
+     "name": "CLEPSYDRA",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/clepsydra",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "drum-machine",
+      "generative",
+      "rhythm",
+      "sequencer",
+      "midi",
+      "usb-audio",
+      "experimental"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Drum machine of six dripping taps for the FM-1: each tap drips by the logistic map, from steady time through swing and four- or eight-drop grooves into chaos, on eleven synthesised drums. Not yet run on a real FM-1.",
+     "latest": "main @ 0fac92e",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/desert-island",
+     "name": "Desert Island",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/desert-island",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "chords",
+      "songwriting",
+      "synth-engine",
+      "sampler",
+      "effects",
+      "sequencer",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Rights warning: bundles Casio's CZ-1 factory tones as sound data. Songwriting instrument for the FM-1 with chord slots on the top row, a lead that follows the chord, 48 sounds, effects and eleven saved songs; a ChoralRo…",
+     "latest": "1.0-beta1",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/faded-signal-fm1",
+     "name": "Faded Signal FM-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/faded-signal-fm1",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "groovebox",
+      "sequencer",
+      "fx",
+      "arpeggiator",
+      "drums",
+      "fm",
+      "generative"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Tape-worn synth, seven-track groovebox and drop-in effects box with analog and FM engines, 64-step patterns with p-locks and the Sequence Genie generator; a port of the author's New 3DS app, built on Dinghy.",
+     "latest": "v2.2",
+     "first_release": "2026-11-29",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/fm1-dark",
+     "name": "FM1 Dark",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/fm1-dark",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "generative",
+      "ambient",
+      "synth-engine",
+      "sequencer",
+      "arpeggiator",
+      "effects",
+      "experimental"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Generative dark-ambient instrument for the FM-1 with 32 original scenes, 32 variations each, in-scale replies to played keys and four main controls: Activity, Grit, Distance and Drift. Emulator-tested only.",
+     "latest": "0.8.0-rc1",
+     "first_release": "2026-11-29",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/fm1-shrink",
+     "name": "FM-1 Shrink",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/fm1-shrink",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "fm1-base",
+      "felucca",
+      "build-tools",
+      "flash-size",
+      "python"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Command-line tool that rebuilds a Felucca or fm1-base firmware project with progressively smaller settings until it fits the FM-1's code, RAM and buffer limits, and reports how full each region is.",
+     "latest": "v1.0.0",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/fm1-sounds-standard",
+     "name": "FM-1 sounds standard",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/fm1-sounds-standard",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "sound-bank",
+      "patch-format",
+      "specification",
+      "library",
+      "dx7",
+      "sfz",
+      "web"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Draft file format for sharing sounds between FM-1 firmwares, with a JSON schema, a JavaScript library, a checker, test vectors and a browser page that checks files.",
+     "latest": "main @ 6906640",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/gaze-1",
+     "name": "GAZE-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/gaze-1",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "fx",
+      "generative",
+      "sequencer",
+      "drums",
+      "guitar",
+      "emulator",
+      "vocal"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Shoegaze synthesizer with guitar-pickup and vocal voices, a seven-pedal stereo effects rig, a generative song engine and an eight-slot sequence composer, with a browser studio that runs the same C code.",
+     "latest": "v0.5-beta",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/jamesos-plaits",
+     "name": "JamesOS Plaits",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/jamesos-plaits",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "sdk",
+      "library",
+      "oscillator",
+      "plaits"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      },
+      {
+       "id": "m-vave-smk-37",
+       "name": "M-VAVE SMK-37 Pro / Elite",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-smk-37",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-smk-37.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+       }
+      }
+     ],
+     "summary": "The Plaits sound engines and stmlib as JamesOS runs them on the FM-1 and SMK-37 Pro: 24 models reworked for the units' CPU, with a C interface, profiles and build policy. A library mounted as a submodule of JamesOS.",
+     "latest": "main @ 68ce7c4",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/kubyz-breaker",
+     "name": "KUBYZ BREAKER",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/kubyz-breaker",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "sampler",
+      "drums",
+      "performance",
+      "fx",
+      "sequencer",
+      "generative",
+      "usb-audio",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Break chopper built from LOAF BREAKER that swaps the record breaks for ten recordings of a kubyz (a Bashkir mouth harp), with 13 play modes of long pieces and rests, 64 built-in patterns and a four-channel USB audio out…",
+     "latest": "v1.0.3",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/micropython-fm1",
+     "name": "MicroPython for the FM-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/micropython-fm1",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "python",
+      "repl",
+      "midi",
+      "sdk",
+      "prototype",
+      "open-source"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "MicroPython port that links M-VAVE's FM1 Open application code and adds a Python REPL over USB MIDI, fm1 and synth modules and a 64 KiB filesystem; it builds and passes emulator tests but has not run on an FM-1.",
+     "latest": "main @ b3a86b5",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/rs-vavy",
+     "name": "roadshow RS-VAVY",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/rs-vavy",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "groovebox",
+      "sampler",
+      "sequencer",
+      "synth-engine",
+      "drums",
+      "generative",
+      "mpe",
+      "bluetooth",
+      "usb-audio",
+      "ableton"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Four-track groovebox for the FM-1 with grain, synth, FM and drum-kit engines, a step sequencer with locks and tricks, generative flock, scenes and songs, MPE, Bluetooth headphones and a bridge to Ableton Live.",
+     "latest": "1.0",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/seamonster-choir",
+     "name": "Seamonster Choir",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/seamonster-choir",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "choir",
+      "sequencer",
+      "sampler",
+      "arpeggiator",
+      "fx",
+      "game",
+      "emulator",
+      "educational"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Turns the FM-1 into a keyboard of twenty sea-monster voices with four voice knobs, a four-singer choir that loops a 32-step phrase, a shell sampler and three saved songs.",
+     "latest": "v2.7.2-beta",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/sim-fm-1-ios",
+     "name": "sim FM-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/sim-fm-1-ios",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "emulator",
+      "ios",
+      "sloop"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "iPhone app that emulates the FM-1 with a touch keyboard and a firmware catalogue, starting on SLOOP 2.8.5. The interface and guide are in Russian.",
+     "latest": "v1.3.1",
+     "first_release": "2026-11-29",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/sm-87",
+     "name": "SM-87",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/sm-87",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "sequencer",
+      "sampler",
+      "drum-machine",
+      "effects",
+      "reverb",
+      "sysex",
+      "usb-midi",
+      "midi-clock",
+      "emulator",
+      "web",
+      "retro"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Recreates a late-1980s studio: an MMT-8 style sequencer with 100 parts and 100 songs, an S700 and X7000 style sampler fed over USB, an HR-16 style drum machine and a MIDIVerb style effect.",
+     "latest": "v0.1.2",
+     "first_release": "2026-11-29",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/somewhere-else",
+     "name": "Somewhere Else",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/somewhere-else",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "game",
+      "groovebox",
+      "generative",
+      "sequencer",
+      "synth-engine",
+      "drums",
+      "fx",
+      "looper",
+      "emulator"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Road-trip game and generative groovebox: drive through 28 places while ten radio stations compose music as you go, play over the song with the keys, or record loops on a four-track groovebox.",
+     "latest": "v1.9",
+     "first_release": "2026-11-29",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/surf-sloop",
+     "name": "SURF SLOOP",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/surf-sloop",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "game",
+      "groovebox",
+      "sequencer",
+      "synth-engine",
+      "drums",
+      "sampler",
+      "fx",
+      "performance",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "SLOOP 2.8.5 with Filter Surfer, a hidden surf game that runs over the music you are playing: a knob steers the board, the wave moves in time with the beat and the game drives the filter, echo, tape stop and tempo.",
+     "latest": "main @ 57e52ba",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m-vave-fm-1/woodshed",
+     "name": "WOODSHED",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/woodshed",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "practice",
+      "drums",
+      "backing-tracks",
+      "trainer",
+      "drone",
+      "metronome",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "summary": "Guitar practice mode for the FM-1 built on Felucca: drums in eleven grooves, backing chords and bass in any key, a tempo-ramp and gap-bar trainer, a drone and a fret-neck display. Not yet tested on hardware.",
+     "latest": "main @ d5a4f54",
+     "first_release": "2026-11-29",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m5stack-cardputer/bay-mud",
+     "name": "Bay Mud",
+     "url": "https://altstrument.org/firmware/m5stack-cardputer/bay-mud",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth",
+      "synth-engine",
+      "guitar",
+      "sequencer",
+      "lfo",
+      "modulation",
+      "presets",
+      "editor",
+      "usb-midi",
+      "midi",
+      "sd-card",
+      "esp32-s3",
+      "web"
+     ],
+     "devices": [
+      {
+       "id": "m5stack-cardputer",
+       "name": "M5Stack Cardputer",
+       "manufacturer": "M5Stack",
+       "manufacturer_slug": "m5stack",
+       "url": "https://altstrument.org/devices/m5stack-cardputer",
+       "category": "handheld",
+       "image": {
+        "src": "/images/devices/m5stack-cardputer.jpg",
+        "style": "photo",
+        "credit": "M5Stack",
+        "license": "manufacturer product image",
+        "source_url": "https://shop.m5stack.com/products/m5stack-cardputer-adv-version-esp32-s3"
+       }
+      }
+     ],
+     "summary": "Cardputer-ADV firmware with three modes: a six-voice guitar synth played one voice per string from a Fishman TriplePlay, an 8-track polyphonic MIDI sequencer, and 16 LFOs and envelopes sent as CCs to external gear.",
+     "latest": "v0.3.0",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m5stack-cardputer/sistra-cardputer",
+     "name": "Sistra Cardputer",
+     "url": "https://altstrument.org/firmware/m5stack-cardputer/sistra-cardputer",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "sampler",
+      "sequencer",
+      "drums",
+      "recording",
+      "lfo",
+      "modulation",
+      "filter",
+      "delay",
+      "reverb",
+      "usb-midi",
+      "midi",
+      "sd-card",
+      "esp32-s3",
+      "web"
+     ],
+     "devices": [
+      {
+       "id": "m5stack-cardputer",
+       "name": "M5Stack Cardputer",
+       "manufacturer": "M5Stack",
+       "manufacturer_slug": "m5stack",
+       "url": "https://altstrument.org/devices/m5stack-cardputer",
+       "category": "handheld",
+       "image": {
+        "src": "/images/devices/m5stack-cardputer.jpg",
+        "style": "photo",
+        "credit": "M5Stack",
+        "license": "manufacturer product image",
+        "source_url": "https://shop.m5stack.com/products/m5stack-cardputer-adv-version-esp32-s3"
+       }
+      }
+     ],
+     "summary": "Sixteen-track sampler and step sequencer for the Cardputer-ADV, made for Sistra, playing samples from the SD card or the built-in mic out of a 6.7 MB flash pool, with per-step parameter locks, per-sound LFOs, filters an…",
+     "latest": "v0.3.0",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "music-thing-workshop-computer/workshop-cardputer",
+     "name": "Workshop Cardputer",
+     "url": "https://altstrument.org/firmware/music-thing-workshop-computer/workshop-cardputer",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "flasher",
+      "loader",
+      "cards",
+      "wifi",
+      "sd-card",
+      "esp32-s3",
+      "web"
+     ],
+     "devices": [
+      {
+       "id": "m5stack-cardputer",
+       "name": "M5Stack Cardputer",
+       "manufacturer": "M5Stack",
+       "manufacturer_slug": "m5stack",
+       "url": "https://altstrument.org/devices/m5stack-cardputer",
+       "category": "handheld",
+       "image": {
+        "src": "/images/devices/m5stack-cardputer.jpg",
+        "style": "photo",
+        "credit": "M5Stack",
+        "license": "manufacturer product image",
+        "source_url": "https://shop.m5stack.com/products/m5stack-cardputer-adv-version-esp32-s3"
+       }
+      },
+      {
+       "id": "music-thing-workshop-computer",
+       "name": "Music Thing Modular Workshop System Computer",
+       "manufacturer": "Music Thing Modular",
+       "manufacturer_slug": "music-thing-modular",
+       "url": "https://altstrument.org/devices/music-thing-workshop-computer",
+       "category": "eurorack",
+       "image": {
+        "src": "/images/devices/music-thing-workshop-computer.jpg",
+        "style": "photo",
+        "credit": "Music Thing Modular",
+        "license": "manufacturer product image",
+        "source_url": "https://www.musicthing.co.uk/workshopsystem/"
+       }
+      }
+     ],
+     "summary": "Cardputer-ADV firmware that writes Workshop System Computer program cards over USB without a laptop, fetching any card in the official catalogue over Wi-Fi or taking your own .uf2 files from the SD card, then reading th…",
+     "latest": "v0.3.0",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "nintendo-3ds/faded-signal",
+     "name": "Faded Signal",
+     "url": "https://altstrument.org/firmware/nintendo-3ds/faded-signal",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth",
+      "groovebox",
+      "sequencer",
+      "fx",
+      "tape",
+      "touch",
+      "handheld",
+      "homebrew",
+      "generative"
+     ],
+     "devices": [
+      {
+       "id": "nintendo-3ds",
+       "name": "Nintendo 3DS",
+       "manufacturer": "Nintendo",
+       "manufacturer_slug": "nintendo",
+       "url": "https://altstrument.org/devices/nintendo-3ds",
+       "category": "handheld",
+       "image": {
+        "src": "/images/devices/nintendo-3ds.jpg",
+        "style": "photo",
+        "credit": "Photo by Evan-Amos, via Wikimedia Commons",
+        "license": "public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.jpg"
+       }
+      }
+     ],
+     "summary": "Homebrew tape-worn polysynth for the New 3DS with a six-track groovebox and Sequence Genie generator, twelve drop-in performance effects and a tape recorder that saves WAV files.",
+     "latest": "v1.1",
+     "first_release": "2026-11-29",
+     "new_in_catalog": false
+    },
+    {
+     "id": "nintendo-switch/dualtune-nx",
+     "name": "DualTune NX",
+     "url": "https://altstrument.org/firmware/nintendo-switch/dualtune-nx",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "player",
+      "chiptune",
+      "vgm",
+      "nsf",
+      "visualizer",
+      "homebrew",
+      "nro",
+      "handheld"
+     ],
+     "devices": [
+      {
+       "id": "nintendo-switch",
+       "name": "Nintendo Switch",
+       "manufacturer": "Nintendo",
+       "manufacturer_slug": "nintendo",
+       "url": "https://altstrument.org/devices/nintendo-switch",
+       "category": "handheld",
+       "image": {
+        "src": "/images/devices/nintendo-switch.jpg",
+        "style": "photo",
+        "credit": "Photo by Evan-Amos, via Wikimedia Commons",
+        "license": "public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-wJoyCons-BlRd-Standing-FL.jpg"
+       }
+      }
+     ],
+     "summary": "Homebrew player for NSF, VGM and MP3 files on the Switch that plays a pair of files in sample-accurate sync, with a piano roll read from the sound chip registers, a spectrum view and a per-channel mixer.",
+     "latest": "1.0",
+     "first_release": "2026-11-30",
+     "new_in_catalog": false
+    },
+    {
+     "id": "polyend-tracker/o3-sdk",
+     "name": "o3-sdk",
+     "url": "https://altstrument.org/firmware/polyend-tracker/o3-sdk",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "sdk",
+      "framework",
+      "simulator",
+      "tracker",
+      "firmware-development"
+     ],
+     "devices": [
+      {
+       "id": "polyend-tracker",
+       "name": "Polyend Tracker",
+       "manufacturer": "Polyend",
+       "manufacturer_slug": "polyend",
+       "url": "https://altstrument.org/devices/polyend-tracker",
+       "category": "groovebox",
+       "image": {
+        "src": "/images/devices/polyend-tracker.png",
+        "style": "photo",
+        "credit": "Polyend",
+        "license": "manufacturer product image",
+        "source_url": "https://polyend.com/tracker/"
+       }
+      }
+     ],
+     "summary": "C++ framework, simulator and build for writing whole-firmware instruments for the Polyend Tracker, with a UI toolkit, audio engine, USB install tool and release gate; o3-303 is its first app.",
+     "latest": "main @ 979ebff",
+     "first_release": "2026-11-12",
+     "new_in_catalog": true
+    },
+    {
+     "id": "sonicake-pocket-master/pm-patch",
+     "name": "pm-patch",
+     "url": "https://altstrument.org/firmware/sonicake-pocket-master/pm-patch",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "multi-effects",
+      "guitar",
+      "patcher",
+      "localization",
+      "research"
+     ],
+     "devices": [
+      {
+       "id": "sonicake-pocket-master",
+       "name": "Sonicake Pocket Master",
+       "manufacturer": "Sonicake",
+       "manufacturer_slug": "sonicake",
+       "url": "https://altstrument.org/devices/sonicake-pocket-master",
+       "category": "pedal",
+       "image": {
+        "src": "/images/devices/sonicake-pocket-master.webp",
+        "style": "photo",
+        "credit": "Sonicake",
+        "license": "manufacturer product image",
+        "source_url": "https://www.sonicake.com/products/pocket-master"
+       }
+      }
+     ],
+     "summary": "Python patcher that changes one code byte of Sonicake's Pocket Master V1.3.3 update file so the Chinese-market unit starts in its built-in English menus, and repairs the file's checksums.",
+     "latest": "master @ 553591f",
+     "first_release": "2026-10-03",
+     "new_in_catalog": true
+    },
+    {
+     "id": "valeton-gp-5/gp5-link",
+     "name": "GP5 Link",
+     "url": "https://altstrument.org/firmware/valeton-gp-5/gp5-link",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "controller",
+      "ble",
+      "nrf52840",
+      "web-bluetooth",
+      "pwa",
+      "presets",
+      "hardware",
+      "guitar"
+     ],
+     "devices": [
+      {
+       "id": "valeton-gp-5",
+       "name": "Valeton GP-5",
+       "manufacturer": "Valeton",
+       "manufacturer_slug": "valeton",
+       "url": "https://altstrument.org/devices/valeton-gp-5",
+       "category": "pedal",
+       "image": {
+        "src": "/images/devices/valeton-gp-5.webp",
+        "style": "photo",
+        "credit": "Valeton",
+        "license": "manufacturer product image",
+        "source_url": "https://www.valeton.net/product/gp-5/"
+       }
+      }
+     ],
+     "summary": "nRF52840 firmware for a guitar-mounted controller that changes Valeton GP-5 presets over Bluetooth LE from two push-push knobs, with a browser app for editing the preset map and a second board that shows the preset name…",
+     "latest": "main @ 15b0e4c",
+     "first_release": "2026-11-29",
+     "new_in_catalog": false
+    }
+   ],
+   "versions": [
+    {
+     "id": "ableton-move/schwung-tenebrae",
+     "name": "Tenebrae",
+     "url": "https://altstrument.org/firmware/ableton-move/schwung-tenebrae",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "synth"
+     ],
+     "devices": [
+      {
+       "id": "ableton-move",
+       "name": "Ableton Move",
+       "manufacturer": "Ableton",
+       "manufacturer_slug": "ableton",
+       "url": "https://altstrument.org/devices/ableton-move",
+       "category": "groovebox",
+       "image": {
+        "src": "/images/devices/ableton-move.jpg",
+        "style": "photo",
+        "credit": "Ableton",
+        "license": "manufacturer product image",
+        "source_url": "https://www.ableton.com/en/move/"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v1.2.0",
+       "date": "2026-11-29",
+       "url": "https://github.com/legsmechanical/schwung-tenebrae/releases/tag/v1.2.0",
+       "notes": "Adds a custom Remote UI that draws the whole synth as one panel, with the preset browser, six knob pages with graphics and the Random page."
+      }
+     ]
+    },
+    {
+     "id": "akai-mpc-live/plugin-manager",
+     "name": "OpenMPC Plugin Manager",
+     "url": "https://altstrument.org/firmware/akai-mpc-live/plugin-manager",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "loader",
+      "utility",
+      "platform",
+      "ui"
+     ],
+     "devices": [
+      {
+       "id": "akai-mpc-live",
+       "name": "Akai Professional MPC Live / Live II / X / One / Key 61",
+       "manufacturer": "Akai Professional",
+       "manufacturer_slug": "akai-professional",
+       "url": "https://altstrument.org/devices/akai-mpc-live",
+       "category": "sampler",
+       "image": {
+        "src": "/images/devices/akai-mpc-live.jpg",
+        "style": "photo",
+        "credit": "Akai Professional",
+        "license": "manufacturer product image",
+        "source_url": "https://www.akaipro.com/mpc-live-2/"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "plugin-manager-g2-v2.2.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/open-mpc/plugin-manager/releases/tag/plugin-manager-g2-v2.2.0",
+       "notes": "Adds thumbnail packs, so plugins added to the catalog after a release get their pictures through SETTINGS > THUMBNAILS (GET, then APPLY) without a new release, and a link from an installed plugin's card on the web page…"
+      },
+      {
+       "version": "plugin-manager-app-v2.2.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/open-mpc/plugin-manager/releases/tag/plugin-manager-app-v2.2.0",
+       "notes": "The app now also comes as an armv7 build for Gen1 MPC and Force on MPC OS 3.10.1, tested on a Force, and takes the thumbnail packs of Plugin Manager 2.2.0."
+      }
+     ]
+    },
+    {
+     "id": "akai-mpc-sample/melodee-sample",
+     "name": "Melodee (MPC Sample)",
+     "url": "https://altstrument.org/firmware/akai-mpc-sample/melodee-sample",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "established",
+     "brick_risk": false,
+     "tags": [
+      "groovebox",
+      "sequencer",
+      "sampler",
+      "platform",
+      "midi"
+     ],
+     "devices": [
+      {
+       "id": "akai-mpc-sample",
+       "name": "Akai Professional MPC Sample",
+       "manufacturer": "Akai Professional",
+       "manufacturer_slug": "akai-professional",
+       "url": "https://altstrument.org/devices/akai-mpc-sample",
+       "category": "sampler",
+       "image": {
+        "src": "/images/devices/akai-mpc-sample.webp",
+        "style": "photo",
+        "credit": "Akai Professional",
+        "license": "manufacturer product image",
+        "source_url": "https://www.akaipro.com/mpc-sample"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v0.10.8",
+       "date": "2026-11-29",
+       "url": "https://github.com/keremimo/melodee-sample/releases/tag/v0.10.8",
+       "notes": "The sample browser shows expansion covers, names and kit and keygroup counts, with covers also on LOAD KIT, ZONES, STARRED and RECENT, and the screensaver can show the selected track's cover. Adds a Recall length settin…"
+      }
+     ]
+    },
+    {
+     "id": "benjamin-poilve-minichord/key-and-cable-advanced-firmware",
+     "name": "minichord advanced firmware (Key & Cable)",
+     "url": "https://altstrument.org/firmware/benjamin-poilve-minichord/key-and-cable-advanced-firmware",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "notable",
+     "brick_risk": false,
+     "tags": [
+      "fork",
+      "synth-engine",
+      "sampler",
+      "drum-machine",
+      "looper",
+      "mpe",
+      "microtonal",
+      "chords",
+      "midi",
+      "open-source",
+      "teensy"
+     ],
+     "devices": [
+      {
+       "id": "benjamin-poilve-minichord",
+       "name": "Benjamin Poilvé minichord",
+       "manufacturer": "Benjamin Poilvé",
+       "manufacturer_slug": "benjamin-poilve",
+       "url": "https://altstrument.org/devices/benjamin-poilve-minichord",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/benjamin-poilve-minichord.webp",
+        "style": "photo",
+        "credit": "Benjamin Poilvé",
+        "license": "manufacturer product image",
+        "source_url": "https://minichord.com/"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "firmware-133",
+       "date": "2026-11-29",
+       "url": "https://github.com/keyandcableco/minichord/releases/tag/firmware-133",
+       "notes": "A chord progression of up to 64 chords can be sent into chord memory over SysEx from a computer and read back, with a CRC-32 on every message. For people writing their own tools; minicontrol has no control for it yet. W…"
+      }
+     ]
+    },
+    {
+     "id": "designburg-vibe-fm-mk1/kracht-vibe",
+     "name": "KRACHT",
+     "url": "https://altstrument.org/firmware/designburg-vibe-fm-mk1/kracht-vibe",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "drums",
+      "kick",
+      "sequencer",
+      "synth-engine",
+      "hard-techno",
+      "sidechain",
+      "reverb",
+      "sdk",
+      "web"
+     ],
+     "devices": [
+      {
+       "id": "designburg-vibe-fm-mk1",
+       "name": "Designburg VIBE FM Mk1",
+       "manufacturer": "Designburg",
+       "manufacturer_slug": "designburg",
+       "url": "https://altstrument.org/devices/designburg-vibe-fm-mk1",
+       "category": "synth"
+      }
+     ],
+     "releases": [
+      {
+       "version": "v0.6.0",
+       "date": "2026-11-29",
+       "url": "https://github.com/Kracht/kracht-vibe/releases/tag/v0.6.0",
+       "notes": "Encoder A picks the lane, B the kick preset and DATA browses the lane's pattern book, with a press starting the pattern from the next bar. A line under the encoders names what each holds, and touch works on steps, lane…"
+      }
+     ]
+    },
+    {
+     "id": "elektron-octatrack/octabam",
+     "name": "octabam",
+     "url": "https://altstrument.org/firmware/elektron-octatrack/octabam",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "established",
+     "brick_risk": false,
+     "tags": [
+      "fx",
+      "machines",
+      "usb-audio",
+      "usb-midi",
+      "bugfixes"
+     ],
+     "devices": [
+      {
+       "id": "elektron-octatrack",
+       "name": "Elektron Octatrack MKI / MKII",
+       "manufacturer": "Elektron",
+       "manufacturer_slug": "elektron",
+       "url": "https://altstrument.org/devices/elektron-octatrack",
+       "category": "sampler",
+       "image": {
+        "src": "/images/devices/elektron-octatrack.webp",
+        "style": "photo",
+        "credit": "Elektron",
+        "license": "manufacturer press kit",
+        "source_url": "https://www.elektron.se/press"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v0.6.1",
+       "date": "2026-11-30",
+       "url": "https://github.com/sambanks/octabam/releases/tag/v0.6.1",
+       "notes": "Fixes MORPH's long-press timer cancelling other pending timers, which could leave AED on the previous track's sample or stop the panel redrawing, in all three remixes. Measured in the port and on the author's MKII; MORP…"
+      }
+     ]
+    },
+    {
+     "id": "expert-sleepers-disting-nt/distingnt-api",
+     "name": "distingNT_API",
+     "url": "https://altstrument.org/firmware/expert-sleepers-disting-nt/distingnt-api",
+     "kind": "tool",
+     "status": "active",
+     "quality": "foundational",
+     "brick_risk": false,
+     "tags": [
+      "sdk"
+     ],
+     "devices": [
+      {
+       "id": "expert-sleepers-disting-nt",
+       "name": "Expert Sleepers disting NT",
+       "manufacturer": "Expert Sleepers",
+       "manufacturer_slug": "expert-sleepers",
+       "url": "https://altstrument.org/devices/expert-sleepers-disting-nt",
+       "category": "eurorack",
+       "image": {
+        "src": "/images/devices/expert-sleepers-disting-nt.jpg",
+        "style": "photo",
+        "credit": "Expert Sleepers",
+        "license": "manufacturer product image",
+        "source_url": "https://www.expert-sleepers.co.uk/distingNT.html"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v1.20.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/expertsleepersltd/distingNT_API/releases/tag/v1.20.0",
+       "notes": "Matches firmware 1.20.0 and requires API version 16."
+      }
+     ]
+    },
+    {
+     "id": "expert-sleepers-disting-nt/nt-helper",
+     "name": "nt_helper",
+     "url": "https://altstrument.org/firmware/expert-sleepers-disting-nt/nt-helper",
+     "kind": "tool",
+     "status": "active",
+     "quality": "established",
+     "brick_risk": false,
+     "tags": [
+      "editor"
+     ],
+     "devices": [
+      {
+       "id": "expert-sleepers-disting-nt",
+       "name": "Expert Sleepers disting NT",
+       "manufacturer": "Expert Sleepers",
+       "manufacturer_slug": "expert-sleepers",
+       "url": "https://altstrument.org/devices/expert-sleepers-disting-nt",
+       "category": "eurorack",
+       "image": {
+        "src": "/images/devices/expert-sleepers-disting-nt.jpg",
+        "style": "photo",
+        "credit": "Expert Sleepers",
+        "license": "manufacturer product image",
+        "source_url": "https://www.expert-sleepers.co.uk/distingNT.html"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v2.67.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/No-Such-Device/nt_helper/releases/tag/v2.67.0",
+       "notes": "Adds interactive Parametric EQ plots with a frequency axis and band enable buttons, interactive Mono and Stereo Mixer strips in the controller, and read/write of editable text parameters over MCP. Raises the macOS requi…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/abyss",
+     "name": "ABYSS",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/abyss",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "noise",
+      "experimental",
+      "fx",
+      "delay",
+      "midi",
+      "usb-midi",
+      "emulator",
+      "web"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.1.1",
+       "date": "2026-11-30",
+       "url": "https://github.com/Tentacletunes/abyss/releases/tag/v1.1.1",
+       "notes": "The home page shows the animated scene of the sound that is playing."
+      },
+      {
+       "version": "1.1",
+       "date": "2026-11-30",
+       "url": "https://github.com/Tentacletunes/abyss/releases/tag/v1.1",
+       "notes": "Adds a reverb (0.8 to 60 s with freeze, mod, tone and shimmer) and an FX chain whose drive, delays and reverb can run in any order, six harsh noise presets, an animated screen for every page and preset, a CC for every p…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/amb-1",
+     "name": "AMB-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/amb-1",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "foundational",
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "performance"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.3.3",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-amb/releases/tag/v1.3.3",
+       "notes": "Gives the screen M-VAVE's own start-up setup, which fixes washed-out colours, missing reds or a blank screen on newer FM-1s; saving a piece's settings no longer drops the sound, and starting an update from an install pa…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/arctic-scream",
+     "name": "Arctic Scream",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/arctic-scream",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "sequencer",
+      "fx",
+      "reverb",
+      "delay",
+      "ambient",
+      "chords",
+      "arpeggiator",
+      "editor",
+      "emulator",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "2.2.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/PolarPatch/Arctic-scream-FM-1/releases/tag/v2.2.0",
+       "notes": "The release page only names the pull request, which brings the fixes from GR!MM 3.0 and two additions called GUOVSAGIS and CELL."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/boardwalk",
+     "name": "Boardwalk",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/boardwalk",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "game",
+      "emulator",
+      "midi"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.9.3",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-boardwalk/releases/tag/v0.9.3",
+       "notes": "Gives the screen M-VAVE's own start-up setup, which fixes washed-out colours, missing reds or a blank screen on newer FM-1s; saving no longer drops the sound, updates from an install page are more reliable and the emula…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/chordism",
+     "name": "Chordism",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/chordism",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "synth",
+      "chords",
+      "arpeggiator",
+      "fx",
+      "reverb",
+      "delay",
+      "ble-midi",
+      "usb-audio",
+      "midi",
+      "port"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.9.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-chordism/releases/tag/v0.9.1",
+       "notes": "Gives the screen M-VAVE's own start-up setup, which fixes washed-out colours, missing reds or a blank screen on newer FM-1s; saving no longer drops the sound, Bluetooth MIDI no longer drops messages or hangs with some d…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/duell",
+     "name": "DUELL",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/duell",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "performance",
+      "fx",
+      "midi"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      },
+      {
+       "id": "m-vave-smk-37",
+       "name": "M-VAVE SMK-37 Pro / Elite",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-smk-37",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-smk-37.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.5.1",
+       "date": "2026-11-30",
+       "url": "https://github.com/oscillr/DUELL/releases/tag/v1.5.1",
+       "notes": "The unit's USB name becomes FM-1 DUELL (SMK-37 DUELL on the SMK-37), so the Firmware Hub finds it without an extra click when installing another firmware."
+      },
+      {
+       "version": "1.5",
+       "date": "2026-11-29",
+       "url": "https://github.com/oscillr/DUELL/releases/tag/v1.5",
+       "notes": "Adds analog drift and warmth, a bucket-brigade style chorus, USB HOST for plugging in a USB MIDI keyboard through a powered hub, MIDI clock out over USB, and a MORPH fader per part in the editor. Key velocity now works…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/dwnlo",
+     "name": "DWNLO",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/dwnlo",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "drums",
+      "groovebox",
+      "sequencer",
+      "synth-engine",
+      "fx",
+      "midi",
+      "usb-audio",
+      "emulator",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.1.1-beta",
+       "date": "2026-11-30",
+       "url": "https://github.com/jeffwebb-to/dwnlo/releases/tag/v0.1.1-beta",
+       "notes": "Still a beta. Recognises the UC25HQ80 flash chip of newer FM-1s so saving, backup and installing work there, gives the screen M-VAVE's own start-up setup, and lets the rescue script handle that chip and V16 as well as V…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/flat-20",
+     "name": "FLAT-20",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/flat-20",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "analog-modeling",
+      "korg",
+      "filter",
+      "fx",
+      "midi",
+      "usb-audio",
+      "performance"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.4.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/thenewwazoo/FLAT-20/releases/tag/v0.4.0",
+       "notes": "Release page has only a changelog link; the tagged commit adds fine knobs while SEL is held and envelope graphs that keep their scale."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/fm1-tonic",
+     "name": "FM1 Tonic",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/fm1-tonic",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "drums",
+      "sequencer",
+      "synth-engine",
+      "fx",
+      "usb-midi",
+      "usb-audio",
+      "emulator",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.9.3",
+       "date": "2026-11-30",
+       "url": "https://github.com/luigirossi-music/fm1-tonic/releases/tag/v1.9.3",
+       "notes": "The release page only points to the web installer. The tagged commit message gives no detail beyond the version."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/fm1burger",
+     "name": "Burger Studio",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/fm1burger",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "groovebox",
+      "sequencer",
+      "drums",
+      "synth-engine",
+      "midi",
+      "usb-midi",
+      "android"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v3.79-lab",
+       "date": "2026-11-30",
+       "url": "https://github.com/perawoga2-coder/fm1burger/releases/tag/v3.79-lab",
+       "notes": "Pre-release, the latest of nine lab builds from v3.71-lab to v3.79-lab published from 2026-11-29 to 2026-11-30, not listed separately. The release notes of each only repeat that the three app lines install side by side."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/fomni-1",
+     "name": "FoMni-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/fomni-1",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "foundational",
+     "brick_risk": false,
+     "tags": [
+      "chords",
+      "synth-engine",
+      "performance"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.5.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-fomni/releases/tag/v0.5.1",
+       "notes": "Gives the screen M-VAVE's own start-up setup, which fixes washed-out colours, missing reds or a blank screen on newer FM-1s; saved chords and settings carry over."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/grimm",
+     "name": "GR!MM",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/grimm",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "foundational",
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "sequencer",
+      "sampler",
+      "fx",
+      "reverb",
+      "delay",
+      "granular",
+      "chords",
+      "arpeggiator",
+      "ambient",
+      "editor",
+      "emulator",
+      "midi",
+      "usb-audio"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "3.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/GRiMMBIENT/grimm/releases/tag/v3.0",
+       "notes": "Adds three screen themes (EYE, BRUTAL, MINIMAL), a LEVELS page with meters, a metronome, a scale per track, and DRIVE as a send effect. Song mode no longer restarts tracks, and saves wait for silence or fade around the…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/loaf-breaker",
+     "name": "LOAF BREAKER",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/loaf-breaker",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "sampler",
+      "drums",
+      "performance",
+      "fx",
+      "sequencer",
+      "looper",
+      "emulator",
+      "midi",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.9.103",
+       "date": "2026-11-30",
+       "url": "https://github.com/FLEXOR-R/loaf-breaker/releases/tag/loaf-v0.9.103",
+       "notes": "Rearranges the SONG DROP and BUILD pages (a separate kick for the drop, no tempo rise on BUILD), marks each slice as kick, snare, hat or other hit, smooths break changes, and adds a SEQ STEP view for writing a break ste…"
+      },
+      {
+       "version": "0.9.102",
+       "date": "2026-11-29",
+       "url": "https://github.com/FLEXOR-R/loaf-breaker/releases/tag/loaf-v0.9.102",
+       "notes": "Gives the snare, hat and clap the KICK menu's tabbed pages, adds HAT LAB and CLAP LAB beside SNARE LAB, and opens SEQ on new BAR and other views. Copy, undo and clear need SEL held."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/lrry",
+     "name": "L/RRY",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/lrry",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "fx",
+      "performance",
+      "sequencer",
+      "arpeggiator",
+      "emulator",
+      "editor",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.2.1 beta",
+       "date": "2026-11-30",
+       "url": "https://github.com/oscillr/LRRY/releases/tag/v0.2.1-beta",
+       "notes": "Pre-release. L/RRY keeps its own settings apart from DUELL's; updating from 0.2.0 resets settings once (patches stay) and shows the first-start guide again."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/matryoshka",
+     "name": "Matryoshka",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/matryoshka",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "modular",
+      "editor",
+      "emulator",
+      "patch",
+      "sequencer",
+      "arpeggiator",
+      "fork"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.31.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/glvno/matryoshka/releases/tag/v1.31.1",
+       "notes": "Editor-only update. A Voicing now gives plain patches extra voices, effects in an FX drawer warn when they would go silent switched off, and the CPU estimate gets a larger margin. The FM-1 stays on firmware 1.31.0."
+      },
+      {
+       "version": "1.31.0",
+       "date": "2026-11-29",
+       "url": "https://github.com/glvno/matryoshka/releases/tag/v1.31.0",
+       "notes": "Firmware release; the editor syncs only with 1.31.0 (patch format 72) and offers factory sounds version 26. The Harmonizer plays into Steps in the factory patches, MASTER now also turns USB playback, and adds velocity t…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/medieval-monsters-sounds",
+     "name": "Medieval Monsters Sounds",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/medieval-monsters-sounds",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "groovebox",
+      "sequencer",
+      "synth-engine",
+      "fx",
+      "fork",
+      "voice",
+      "midi"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.0.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/saulofilho/medieval-monsters-sounds/releases/tag/v1.0.0",
+       "notes": "First full release, tested on an FM-1. Five medieval instruments (shawm, hurdy-gurdy, psaltery, bells, tabor), a Latin chant voice with fifty-four words, a demo estampie, the manuscript screens, its own firmware identit…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/mocky",
+     "name": "Mocky",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/mocky",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "ui",
+      "research"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.9.3",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-mocky/releases/tag/v0.9.3",
+       "notes": "Fixes washed-out colours, missing reds or a blank screen on newer FM-1s with the FM-1 / M-VAVE logo under the screen. The rescue script accepts an FM-1 whose bootloader settings file was rewritten by another tool and ex…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/monk-1",
+     "name": "MONK-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/monk-1",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "voice",
+      "performance",
+      "velocity",
+      "midi"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.10.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-monk/releases/tag/v0.10.1",
+       "notes": "Fixes washed-out colours, missing reds or a blank screen on newer FM-1s with the FM-1 / M-VAVE logo under the screen. The rescue script now also reaches an FM-1 that starts normally and can fetch M-VAVE's V16 firmware."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/mtvave-32",
+     "name": "MTvave-32",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/mtvave-32",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "fm",
+      "midi",
+      "usb-midi",
+      "drums",
+      "reverb",
+      "game"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.0.1",
+       "date": "2026-11-30",
+       "url": "https://github.com/dani-the-alien/MTvave-32/releases/tag/1.0.1",
+       "notes": "Adds the metadata The Firmware Hub needs to list it; otherwise identical to 1.0.0."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/nullwave",
+     "name": "nullwave",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/nullwave",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "groovebox",
+      "sequencer",
+      "synth-engine",
+      "drums",
+      "sampler",
+      "performance"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v0.1.5",
+       "date": "2026-11-29",
+       "url": "https://github.com/nullwave-cc/fm1/releases/tag/v0.1.5",
+       "notes": "Still a beta. The top key row now sends aftertouch and plays at its real velocity, the editor's channel strips mute and solo, and a new manual in English and Spanish is added."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/nullwave-editor",
+     "name": "nullwave editor",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/nullwave-editor",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "editor",
+      "midi",
+      "web-midi",
+      "backup",
+      "presets",
+      "librarian"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v0.3.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/nullwave-cc/fm1-editor/tree/v0.3.1",
+       "notes": "Git tag; no GitHub release page. Adds mute and solo on the channel strips, keeps the picked channel, and makes PLAY stop while playing with a beat dot on each step."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/obscura-line",
+     "name": "Obscura Line",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/obscura-line",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "game",
+      "sequencer",
+      "synth-engine"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/MammothCheese/obscuraline/releases/tag/v1.1",
+       "notes": "Adds a low-battery warning, a Japanese edition (obscura-ja-1.1.fwsc) with a Japanese guide, and browser play pages that run the game on a pretend FM-1."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/oca-1",
+     "name": "OCA-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/oca-1",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "game",
+      "emulator",
+      "midi",
+      "usb-midi",
+      "usb-audio"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v0.9.3",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-ocarina/releases/tag/v0.9.3",
+       "notes": "Fixes washed-out colours, missing reds or a blank screen on newer FM-1s with the FM-1 / M-VAVE logo under the screen. Saving settings no longer drops the sound, and starting an update from an install page is more reliab…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/og-synth",
+     "name": "OG Synth",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/og-synth",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "fm",
+      "wavetable",
+      "physical-modeling",
+      "drums",
+      "sequencer",
+      "arpeggiator",
+      "fx",
+      "midi",
+      "usb-midi",
+      "editor",
+      "emulator"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "2.2.0",
+       "date": "2026-11-29",
+       "url": "https://github.com/mikejohnsonbeats/OG-Synth-source/releases/tag/v2.2.0",
+       "notes": "Same sounds for much less processor load (eight notes in FM6 from 55 % to 30 %), effects no longer switch off but refuse a setting that does not fit, each MULTI track keeps 8 notes, UNDO works during recording, and CHAN…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/plissken",
+     "name": "Plissken",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/plissken",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "sequencer",
+      "drums",
+      "fx",
+      "sampler",
+      "performance"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.34",
+       "date": "2026-11-29",
+       "url": "https://github.com/dustekin/plissken/releases/tag/v0.34",
+       "notes": "The release page lists only a changelog link. Commits since 0.32 add sequencer instrument switching, an experimental Groovebox mode, a start-up firmware warning, continuous multi-instrument phrase recording and revised…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/polly",
+     "name": "Polly",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/polly",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "established",
+     "brick_risk": false,
+     "tags": [
+      "sequencer",
+      "chords",
+      "midi",
+      "usb-midi",
+      "emulator"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.6.5",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-polly/releases/tag/v0.6.5",
+       "notes": "Fixes washed-out colours, missing reds or a blank screen on newer FM-1s with the FM-1 / M-VAVE logo under the screen. Restoring a backup copies the whole backup before asking for SEL and says why a restore did not go ah…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/rainbow-mode",
+     "name": "Rainbow mode",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/rainbow-mode",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "performance",
+      "synth-engine"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "rainbow-5",
+       "date": "2026-11-30",
+       "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/tag/rainbow-5",
+       "notes": "Twelve effects on the top row, two per button (new BUZZ, CAVE, UNDERWATER, MAGIC, ROBOT and RADIO). They change only the friend's sound and stay on until tapped off. The Disco Moth becomes the Queen Butterfly."
+      },
+      {
+       "version": "rainbow-4.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/tag/rainbow-4.1",
+       "notes": "Stretch gets a new look, a jack-in-the-box, and its name in seven languages is changed."
+      },
+      {
+       "version": "rainbow-4",
+       "date": "2026-11-29",
+       "url": "https://github.com/joshbartlettband-web/felucca-rainbow/releases/tag/rainbow-4",
+       "notes": "Adds a dance squad of five friends (100 in all), blinking and singing animations, a low-battery sign and a HOME-hold screen showing the release."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/ripple",
+     "name": "Ripple",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/ripple",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "scripting",
+      "sdk",
+      "synth-engine",
+      "fx",
+      "loader",
+      "usb",
+      "emulator",
+      "web"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.6.2",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-ripple/releases/tag/v0.6.2",
+       "notes": "Fixes washed-out colours, missing reds or a blank screen on newer FM-1s with the FM-1 / M-VAVE logo under the screen. Writes to the disk and settings saves no longer drop the sound."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/tono",
+     "name": "Tono",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/tono",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "ambient",
+      "generative",
+      "synth-engine",
+      "lfo",
+      "fx",
+      "emulator"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v0.74.3-opt",
+       "date": "2026-11-30",
+       "url": "https://github.com/pietrobolcato/tono/releases/tag/v0.74.3-opt",
+       "notes": "Adds a per-layer CPU view in Ensemble, REC to stop or resume a single layer, and cheaper layer EQ. The release uses Tono's own firmware product ID (FM-1_967); the notes say physical install and return with this ID are n…"
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/vizardfm",
+     "name": "VizardFM",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/vizardfm",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "visuals",
+      "performance",
+      "generative",
+      "emulator",
+      "web",
+      "usb-audio",
+      "usb-midi",
+      "midi",
+      "ui",
+      "editor"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v0.4.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/grownseed/vizardfm/releases/tag/v0.4.1",
+       "notes": "Pins the felucca-bsp reference used by the builds. Since 0.3.4 the releases also carry The Firmware Hub identity, web flasher and USB product-string changes."
+      },
+      {
+       "version": "v0.3.7",
+       "date": "2026-11-29",
+       "url": "https://github.com/grownseed/vizardfm/releases/tag/v0.3.7",
+       "notes": "The web flasher defaults to 512-byte classic mode and closes its MIDI ports."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/x0x",
+     "name": "X0X",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/x0x",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "foundational",
+     "brick_risk": false,
+     "tags": [
+      "drums",
+      "synth-engine",
+      "sequencer",
+      "fx",
+      "usb-audio",
+      "performance"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.3.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/charlesvestal/fm1-x0x/releases/tag/v1.3.1",
+       "notes": "Fixes washed-out colours, missing reds or a blank screen on newer FM-1s with the FM-1 / M-VAVE logo under the screen. Projects carry over."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-smk-37/arctic-scream-smk37",
+     "name": "Arctic Scream SMK-37",
+     "url": "https://altstrument.org/firmware/m-vave-smk-37/arctic-scream-smk37",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "synth-engine",
+      "sequencer",
+      "fx",
+      "reverb",
+      "delay",
+      "ambient",
+      "drone",
+      "chords",
+      "arpeggiator",
+      "editor",
+      "emulator",
+      "port"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-smk-37",
+       "name": "M-VAVE SMK-37 Pro / Elite",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-smk-37",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-smk-37.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "2.2.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/PolarPatch/Arctic-Scream-SMK-37/releases/tag/v2.2.0",
+       "notes": "The release page only names the pull request, which brings the fixes from GR!MM 3.0 and two additions called GUOVSAGIS and CELL. Packages for the Pro, Elite and MKE-P37."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-tank-mini/hyperrig",
+     "name": "HyperRig",
+     "url": "https://altstrument.org/firmware/m-vave-tank-mini/hyperrig",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "fx",
+      "amp-sim",
+      "nam",
+      "ir",
+      "editor",
+      "tuner",
+      "harmonizer",
+      "windows"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-tank-mini",
+       "name": "M-VAVE Tank Mini",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-tank-mini",
+       "category": "pedal",
+       "image": {
+        "src": "/images/devices/m-vave-tank-mini.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.cuvave.com/product?id=tank-mini"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.8.0",
+       "date": "2026-11-30",
+       "url": "https://github.com/danmigdev/hyperrig/releases/tag/v0.8.0",
+       "notes": "Adds an Ambience room reverb and a Dual Delay block, MIDI over Bluetooth so a wireless controller or phone app can play the pedal, user-defined rows in the stage view, and a separate editor bundle in each release for bu…"
+      }
+     ]
+    },
+    {
+     "id": "nintendo-3ds/fm13ds",
+     "name": "FM13DS",
+     "url": "https://altstrument.org/firmware/nintendo-3ds/fm13ds",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "groovebox",
+      "drum-machine",
+      "synth-engine",
+      "handheld",
+      "homebrew",
+      "sequencer",
+      "emulator"
+     ],
+     "devices": [
+      {
+       "id": "nintendo-3ds",
+       "name": "Nintendo 3DS",
+       "manufacturer": "Nintendo",
+       "manufacturer_slug": "nintendo",
+       "url": "https://altstrument.org/devices/nintendo-3ds",
+       "category": "handheld",
+       "image": {
+        "src": "/images/devices/nintendo-3ds.jpg",
+        "style": "photo",
+        "credit": "Photo by Evan-Amos, via Wikimedia Commons",
+        "license": "public domain",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nintendo-3DS-AquaOpen.jpg"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v0.7",
+       "date": "2026-11-30",
+       "url": "https://github.com/AveyCole/FM13DS/releases/tag/v0.7",
+       "notes": "Adds five ports, GHOULBOX 2.4.1, Skiff 2.7.2, CoralFlower 0.7.1, AMB-1 1.3.3 and LOOM-8 0.20.3. The notes say all five boot in the Azahar emulator but none has been tried on a real 3DS."
+      },
+      {
+       "version": "v0.6",
+       "date": "2026-11-29",
+       "url": "https://github.com/AveyCole/FM13DS/releases/tag/v0.6",
+       "notes": "Melodee now saves its settings, sounds, projects and template to sd:/3ds/melodee/flash.bin."
+      },
+      {
+       "version": "v0.5",
+       "date": "2026-11-29",
+       "url": "https://github.com/AveyCole/FM13DS/releases/tag/v0.5",
+       "notes": "Adds the X0X 1.3.1 groovebox port, without MIDI."
+      },
+      {
+       "version": "v0.4",
+       "date": "2026-11-29",
+       "url": "https://github.com/AveyCole/FM13DS/releases/tag/v0.4",
+       "notes": "Adds the Melodee 1.6.1 port, which does not save yet; Bluetooth, USB and MIDI are left out."
+      },
+      {
+       "version": "v0.3",
+       "date": "2026-11-29",
+       "url": "https://github.com/AveyCole/FM13DS/releases/tag/v0.3",
+       "notes": "Adds the OberVave 3.5.5 polysynth port and a QR code for each CIA for FBI's remote install."
+      },
+      {
+       "version": "v0.2",
+       "date": "2026-11-29",
+       "url": "https://github.com/AveyCole/FM13DS/releases/tag/v0.2",
+       "notes": "Renames the launcher from FELUCCA to FM13DS, keeping the title ID and still reading the old SD folder, and adds the JIANT v0.9.18 port."
+      }
+     ]
+    },
+    {
+     "id": "noise-engineering-versio/sublustris-versio",
+     "name": "Sublustris Versio",
+     "url": "https://altstrument.org/firmware/noise-engineering-versio/sublustris-versio",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "reverb",
+      "fx",
+      "ambient",
+      "drone",
+      "emulator"
+     ],
+     "devices": [
+      {
+       "id": "noise-engineering-versio",
+       "name": "Noise Engineering Versio",
+       "manufacturer": "Noise Engineering",
+       "manufacturer_slug": "noise-engineering",
+       "url": "https://altstrument.org/devices/noise-engineering-versio",
+       "category": "eurorack",
+       "image": {
+        "src": "/images/devices/noise-engineering-versio.png",
+        "style": "photo",
+        "credit": "Noise Engineering",
+        "license": "manufacturer product image",
+        "source_url": "https://noiseengineering.us/products/versio/"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "v1.0.86",
+       "date": "2026-11-30",
+       "url": "https://github.com/jeffebauer/sublustris-versio/releases/tag/v1.0.86",
+       "notes": "Louder wet signal, a limiter that eases into hot peaks, no sub-bass rumble on long tails, an earlier WEAR response and a different DECAY range for long tails. Fuller HALL and CANYON tails, a quicker PLATE and smoother f…"
+      }
+     ]
+    },
+    {
+     "id": "polyend-tracker-plus/modular-trackular-plus",
+     "name": "Modular-Trackular Plus",
+     "url": "https://altstrument.org/firmware/polyend-tracker-plus/modular-trackular-plus",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "fork",
+      "platform",
+      "midi",
+      "sequencer",
+      "tracker"
+     ],
+     "devices": [
+      {
+       "id": "polyend-tracker-plus",
+       "name": "Polyend Tracker+",
+       "manufacturer": "Polyend",
+       "manufacturer_slug": "polyend",
+       "url": "https://altstrument.org/devices/polyend-tracker-plus",
+       "category": "groovebox",
+       "image": {
+        "src": "/images/devices/polyend-tracker-plus.webp",
+        "style": "photo",
+        "credit": "Polyend",
+        "license": "manufacturer product image",
+        "source_url": "https://polyend.com/tracker-plus/"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "templates-1.0",
+       "date": "2026-11-29",
+       "url": "https://github.com/FatRodzianko/Modular-Trackular-Plus/releases/tag/templates-1.0",
+       "notes": "Adds the Project Templates mod, switched on in Config > Mods > Templates. Save as Template copies the open project into /Templates on the card, with a choice of leaving out or keeping its patterns, and New from Template…"
+      }
+     ]
+    },
+    {
+     "id": "polyend-tracker/tracker-ff",
+     "name": "tracker-ff",
+     "url": "https://altstrument.org/firmware/polyend-tracker/tracker-ff",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "tracker",
+      "synth-engine",
+      "sequencer",
+      "fx",
+      "sampler",
+      "fork",
+      "plugins"
+     ],
+     "devices": [
+      {
+       "id": "polyend-tracker",
+       "name": "Polyend Tracker",
+       "manufacturer": "Polyend",
+       "manufacturer_slug": "polyend",
+       "url": "https://altstrument.org/devices/polyend-tracker",
+       "category": "groovebox",
+       "image": {
+        "src": "/images/devices/polyend-tracker.png",
+        "style": "photo",
+        "credit": "Polyend",
+        "license": "manufacturer product image",
+        "source_url": "https://polyend.com/tracker/"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.3.1",
+       "date": "2026-11-14",
+       "url": "https://github.com/sbialy/tracker-ff/releases/tag/tracker-ff-v1.3.1",
+       "notes": "Bug fix release; a part whose synth engine is missing from the card can be switched to an installed engine again."
+      }
+     ]
+    },
+    {
+     "id": "valeton-gp-5/frost",
+     "name": "Frost",
+     "url": "https://altstrument.org/firmware/valeton-gp-5/frost",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": true,
+     "tags": [
+      "fx",
+      "amp-modeler",
+      "nam",
+      "ir",
+      "setlist",
+      "usb-audio",
+      "usb-midi",
+      "bluetooth-midi",
+      "web"
+     ],
+     "devices": [
+      {
+       "id": "valeton-gp-5",
+       "name": "Valeton GP-5",
+       "manufacturer": "Valeton",
+       "manufacturer_slug": "valeton",
+       "url": "https://altstrument.org/devices/valeton-gp-5",
+       "category": "pedal",
+       "image": {
+        "src": "/images/devices/valeton-gp-5.webp",
+        "style": "photo",
+        "credit": "Valeton",
+        "license": "manufacturer product image",
+        "source_url": "https://www.valeton.net/product/gp-5/"
+       }
+      }
+     ],
+     "releases": [
+      {
+       "version": "0.1.1",
+       "date": "2026-11-29",
+       "url": "https://github.com/freelender/frost-gp5/releases/tag/v0.1.1",
+       "notes": "Pre-release. Only the controller app section of the image changed. Adds a looper on the website that uses the GP-5 as its USB audio interface, a controller page for the M-VAVE Chocolate Plus, footswitch press, double-pr…"
+      }
+     ]
+    }
+   ],
+   "untagged_updates": 37,
+   "hidden_by_filters": 0
+  },
   {
    "date": "2026-11-29",
    "devices": [
