@@ -110,7 +110,11 @@ firmware and tools) and `versions` (new releases of listed entries), with
 names, links, the devices they run on, and the same shortened summaries and
 release notes. Every device has its brand (`manufacturer`,
 `manufacturer_slug`), `url` and `category`, and an `image` when altstrument
-has a picture of it, with `src` as a path on altstrument.org. Each day also
+has a picture of it, with `src` as a path on altstrument.org. In the devices
+of an entry or release, `role` says how each one relates to it: `device` for
+the device it is filed under, `also` for the other devices it is for, and
+`runs_on` for the device a tool runs on when that is another device.
+Each day also
 counts the untagged updates and filtered changes left out. A later run for the
 same day adds to that day's file. Anything built on the feed must credit
 altstrument.org under CC-BY-4.0, as its `source` field says. Pictures are not

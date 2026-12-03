@@ -96,6 +96,7 @@ def index_catalog(catalog):
             fw_id = fw.get("id")
             if not fw_id:
                 continue
+            also, runs_on = fw.get("also_devices") or [], fw.get("runs_on") or []
             entry = firmwares.setdefault(fw_id, {
                 "name": fw.get("name") or fw_id,
                 "kind": fw.get("kind") or "firmware",
@@ -107,10 +108,15 @@ def index_catalog(catalog):
                 "url": absolute(fw.get("url")),
                 "versions": [],
                 "devices": [],
+                # How each device relates to the entry: the device it is filed
+                # under (the start of its id), its also_devices, or the hardware
+                # it runs on (runs_on).
+                "roles": {d: "runs_on" for d in runs_on} | {d: "also" for d in also}
+                         | {fw_id.split("/", 1)[0]: "device"},
             })
             if dev_id not in entry["devices"]:
                 entry["devices"].append(dev_id)
-            for other in fw.get("also_devices") or []:
+            for other in also + runs_on:
                 if other not in entry["devices"]:
                     entry["devices"].append(other)
             known = {v["version"] for v in entry["versions"]}
@@ -365,7 +371,7 @@ def entry_fields(fw_id, fw, devices):
         "quality": fw["quality"],
         "brick_risk": fw["brick_risk"],
         "tags": fw["tags"],
-        "devices": [device_ref(d, devices) for d in fw["devices"]],
+        "devices": [device_ref(d, devices) | {"role": fw["roles"].get(d)} for d in fw["devices"]],
     }
 
 
