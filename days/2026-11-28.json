@@ -35,7 +35,8 @@
       "credit": "Livtra",
       "license": "manufacturer product image",
       "source_url": "https://livtramusic.com/products/nanocore"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Experimental HARDCORE edition for NanoCore firmware 1.2 that replaces the effect chain with a TR-909 bass drum, a Sherman-style filter and a Mackie channel, and the Livtra screen with its own vector interface, installed…",
@@ -75,7 +76,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "16-band vocoder for the FM-1: a voice streams in from a computer over USB audio and the unit's own two-oscillator synth is shaped by it, with freeze, stereo spread, arpeggiator, MIDI sync and screen-reader support.",
@@ -113,7 +115,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Music theory practice on the FM-1, answered on its own keys: 35 exercises on note names, intervals, scales, chords, keys and melodies, with levels, hints, ear training and saved progress.",
@@ -154,7 +157,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Clip groovebox with a DAW-style timeline: record takes straight into clips, edit them in note cards, a piano roll or a drum grid, and send each lane out on its own MIDI channel. Early beta.",
@@ -192,7 +196,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Work-in-progress generative Buchla-style voice for the FM-1, after Suzanne Ciani's solo Buchla concerts: three self-mutating pattern layers and a pad through a model of a low pass gate.",
@@ -229,7 +234,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Multiplayer edition of the FM1_GTA crime game that links FM-1s over a home Wi-Fi router or router-free ad-hoc Wi-Fi and lets browser emulators join through a small relay program.",
@@ -266,7 +272,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Portable Windows app, with a Simplified Chinese interface, that lists 28 FM-1 firmwares, checks the unit's flash chip, backs up the whole flash and installs a chosen release with M-Flasher.",
@@ -303,7 +310,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Patch set on Jambox FM-1 0.8.1 that builds 64 DX7 voices into the firmware, picked with two knobs on the Play page, and adds a screen-description command to the editor's SysEx.",
@@ -341,7 +349,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Web app that turns an iPhone or iPad into a Bluetooth MIDI controller for an FM-1 running FM1 Open V14, with a touch keyboard, an XY pad and device tilt mapped to effect controllers.",
@@ -380,7 +389,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Drone synth for the FM-1 with 16 algorithms modelled on old console, home computer and PC sound chips, one knob per parameter, a chiptune dungeon-noise groove and a dungeon scene on every page.",
@@ -419,7 +429,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     },
     {
      "id": "m-vave-smk-37",
@@ -434,7 +445,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
-     }
+     },
+     "role": "also"
     }
    ],
    "summary": "Bass-line machine modelled on the TB-303, with Original and Devil Fish models, a 16-pattern sequencer, a random acid pattern generator, a pad synth and the author's own 808 and 909 drum recordings. The release is a comp…",
@@ -474,7 +486,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Four-track groovebox for the FM-1 that ports Mutable Instruments Grids, Plaits and Rings: Grids picks the steps, Plaits is every voice and Rings is the effect. Pre-release; not yet run on a real FM-1.",
@@ -512,7 +525,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Latching drone synth for the FM-1 with detuned saw or feedback-FM layers, fuzz into a 4x12 cabinet, a tape echo and a cassette looper with wow, flutter, reverse and tape stop.",
@@ -551,7 +565,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Groovebox in progress, forked from FIZZ, in which six creatures from medieval manuscript margins each play an instrument and move on screen when their track sounds. Not yet ready to install.",
@@ -590,7 +605,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Generative melody and drum firmware for the FM-1: four melody generators and the Grids drum map run on the unit and play out over USB or BLE MIDI, with a small preview synth voice so it also makes sound alone.",
@@ -628,7 +644,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Performance-focused fork of DUB-1 for the FM-1: black keys mute six parts, white keys trigger sixteen effects that can be latched, plus a browser emulator built from the same source. Untested on a real FM-1.",
@@ -666,7 +683,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Browser editor for the FM-1 running nullwave: live parameters for each channel, a step grid for patterns, scenes and song chain, sound-pack loading, file backup and presets over Web MIDI.",
@@ -705,7 +723,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Four-track performance synth for the FM-1 built on Felucca 1.8.2, with an FM6 bank, mixer, per-track mute, A to D project scenes, MIDI Learn for any CC and a web editor for FM6 voices.",
@@ -743,7 +762,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Browser tool that reads an SMK-37 Pro or Elite's factory calibration block over Web MIDI, or from a flash backup file, and charts the pad, key and pedal response curves against the stock defaults.",
@@ -780,7 +800,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.cuvave.com/product?id=tank-pro"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Windows updater written in Rust plus Python tools that patch the decrypted app.bin of your own Tank Pro firmware package and flash the result through the vendor's upgrade backend.",
@@ -818,7 +839,8 @@
       "credit": "M5Stack",
       "license": "manufacturer product image",
       "source_url": "https://shop.m5stack.com/products/m5stack-cardputer-adv-version-esp32-s3"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Wavetable synth firmware for the Cardputer ADV that acts as a one-channel USB and BLE MIDI sound module, with 38 presets and an on-device editor.",
@@ -857,7 +879,8 @@
       "credit": "Music Thing Modular",
       "license": "manufacturer product image",
       "source_url": "https://www.musicthing.co.uk/workshopsystem/"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "13 loops of piano and choir drifting in and out of step across a long stereo reverb, after the tape loops of Music for Airports. Plays on its own from power-up.",
@@ -895,7 +918,8 @@
       "credit": "Photo by Evan-Amos, via Wikimedia Commons",
       "license": "public domain",
       "source_url": "https://commons.wikimedia.org/wiki/File:Game-Boy-FL.jpg"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Game Boy Color ROMs that show BasePaint pixel-art canvases and play a chiptune generated from each image's measurements.",
@@ -932,7 +956,8 @@
       "credit": "Photo: GeschnittenBrot (crop by Clusternote), via Wikimedia Commons",
       "license": "CC-BY-SA-2.0",
       "source_url": "https://commons.wikimedia.org/wiki/File:Oberheim_Matrix-1000_(black).jpg"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Windows VST3 instrument and standalone app that runs the Matrix-1000's v1.20 firmware on an emulated 6809 board with six voice-chip models, with a rack panel and a full patch editor.",
@@ -972,7 +997,8 @@
       "credit": "Valeton",
       "license": "manufacturer product image",
       "source_url": "https://www.valeton.net/product/gp-200/"
-     }
+     },
+     "role": "device"
     }
    ],
    "summary": "Linux and Android editor for the GP-200 with a songbook, tuner, NAM and IR upload and a builder that writes recolored custom firmware images, with self-updating app and interface.",
@@ -1012,7 +1038,8 @@
       "credit": "Ableton",
       "license": "manufacturer product image",
       "source_url": "https://www.ableton.com/en/move/"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1052,7 +1079,8 @@
       "credit": "Ableton",
       "license": "manufacturer product image",
       "source_url": "https://www.ableton.com/en/move/"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1093,7 +1121,8 @@
       "credit": "Akai Professional",
       "license": "manufacturer product image",
       "source_url": "https://www.akaipro.com/mpc-sample"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1146,7 +1175,8 @@
       "credit": "Elektron",
       "license": "manufacturer press kit",
       "source_url": "https://www.elektron.se/press"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1190,7 +1220,8 @@
       "credit": "Korg",
       "license": "manufacturer product image",
       "source_url": "https://www.korg.com/us/products/dj/electribe_sampler/"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1229,7 +1260,8 @@
       "credit": "Line 6",
       "license": "manufacturer product image",
       "source_url": "https://line6.com/hx-effects/"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1276,7 +1308,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1321,7 +1354,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1364,7 +1398,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1404,7 +1439,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1451,7 +1487,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1492,7 +1529,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=annblack-box"
-     }
+     },
+     "role": "also"
     },
     {
      "id": "m-vave-smk-37",
@@ -1507,7 +1545,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
-     }
+     },
+     "role": "also"
     },
     {
      "id": "m-vave-pocket-amp",
@@ -1522,7 +1561,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=pocket-amp"
-     }
+     },
+     "role": "also"
     },
     {
      "id": "m-vave-fm-1",
@@ -1537,7 +1577,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1579,7 +1620,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     },
     {
      "id": "m-vave-smk-37",
@@ -1594,7 +1636,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
-     }
+     },
+     "role": "also"
     }
    ],
    "releases": [
@@ -1633,7 +1676,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1674,7 +1718,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1717,7 +1762,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1758,7 +1804,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1802,7 +1849,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     },
     {
      "id": "m-vave-smk-37",
@@ -1817,7 +1865,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
-     }
+     },
+     "role": "also"
     }
    ],
    "releases": [
@@ -1862,7 +1911,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -1910,7 +1960,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     },
     {
      "id": "m-vave-smk-37",
@@ -1925,7 +1976,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
-     }
+     },
+     "role": "also"
     }
    ],
    "releases": [
@@ -1967,7 +2019,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2012,7 +2065,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2076,7 +2130,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2128,7 +2183,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2171,7 +2227,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2215,7 +2272,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2268,7 +2326,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2313,7 +2372,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2355,7 +2415,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2410,7 +2471,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2455,7 +2517,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2499,7 +2562,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2549,7 +2613,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2592,7 +2657,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2635,7 +2701,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2681,7 +2748,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=fm-1"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2723,7 +2791,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=pocket-amp"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2766,7 +2835,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.m-vave.com/product.html?id=smk-37-pro"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2810,7 +2880,8 @@
       "credit": "M-VAVE",
       "license": "manufacturer product image",
       "source_url": "https://www.cuvave.com/product?id=tank-mini"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2860,7 +2931,8 @@
       "credit": "M5Stack",
       "license": "manufacturer product image",
       "source_url": "https://shop.m5stack.com/products/m5stack-cardputer-adv-version-esp32-s3"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2902,7 +2974,8 @@
       "credit": "mxmxmx (Ornament & Crime project)",
       "license": "project photo, published in the official O_C repository README",
       "source_url": "https://github.com/mxmxmx/O_C"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2942,7 +3015,8 @@
       "credit": "Polyend",
       "license": "manufacturer product image",
       "source_url": "https://polyend.com/tracker/"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -2985,7 +3059,8 @@
       "credit": "Synthstrom Audible",
       "license": "manufacturer product image",
       "source_url": "https://synthstrom.com/product/deluge/"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -3083,7 +3158,8 @@
       "credit": "TrimUI",
       "license": "manufacturer product image",
       "source_url": "https://trimui.com/pages/trimui-brick"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
@@ -3122,7 +3198,8 @@
      "manufacturer": "PortMaster",
      "manufacturer_slug": "portmaster",
      "url": "https://altstrument.org/devices/portmaster-compatible-handhelds",
-     "category": "handheld"
+     "category": "handheld",
+     "role": "also"
     },
     {
      "id": "trimui-brick",
@@ -3137,7 +3214,8 @@
       "credit": "TrimUI",
       "license": "manufacturer product image",
       "source_url": "https://trimui.com/pages/trimui-brick"
-     }
+     },
+     "role": "device"
     }
    ],
    "releases": [
