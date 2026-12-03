@@ -12,8 +12,9 @@ added, is marked _(new in catalog)_.
 The workflow is scheduled three times a day, after altstrument's daily update.
 GitHub often starts scheduled runs hours late and sometimes skips one, so the
 second and third runs are backups: when one of them finds something new, it
-adds it to that day's issue as a comment. An issue is dated by the day its run
-was scheduled, even when GitHub starts it after midnight. Each run compares the
+adds it to that day's issue as a comment. An issue is dated by the altstrument
+update it reports, however late GitHub starts the run, and changes altstrument
+makes later that day go to the same issue. Each run compares the
 catalog with the previous run's `state.json`, which is kept on the `state`
 branch, along with a [JSON feed](#json-feed) of the digests, so `main` holds
 only code.

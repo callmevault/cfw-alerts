@@ -30,10 +30,14 @@ jobs:
 
       - name: Date the digest
         env:
+          GH_TOKEN: ${{ github.token }}
           SCHEDULE: ${{ github.event.schedule }}
+          CATALOG_REPO: philmillman/altstrument  # the catalog's source; each daily update is one commit
         run: |
-          # GitHub often starts scheduled runs hours late, sometimes after midnight
-          # UTC, so a scheduled run is dated by the day it was due, not the day it started.
+          # GitHub often starts scheduled runs many hours late, sometimes after
+          # altstrument's next daily update, so a digest is dated by the update it
+          # reports: the latest commit "... from the YYYY-MM-DD discover run".
+          # Changes altstrument makes later that day go to the same day.
           now=$(date -u +%s)
           due=$now
           if [ -n "$SCHEDULE" ]; then
@@ -45,7 +49,21 @@ jobs:
               due=$now
             fi
           fi
-          echo "DIGEST_DAY=$(date -u -d "@$due" +%F)" >> "$GITHUB_ENV"
+          # (gh prints the error body on failure, hence "|| day=".)
+          day=$(gh api "repos/$CATALOG_REPO/commits?per_page=100" --jq \
+            '[.[].commit.message | capture("from the (?<d>[0-9]{4}-[0-9]{2}-[0-9]{2}) discover run").d] | first // empty' \
+            2> /dev/null) || day=""
+          [ -z "$day" ] || day=$(date -u -d "$day" +%F 2> /dev/null) || day=""
+          # An update more than three days old, or in the future, means the commit
+          # wording has changed; the digest is then dated by the day the run was due.
+          if [ -n "$day" ] && [ "$(date -u -d "$day" +%s)" -ge "$(date -u -d "$(date -u +%F) 3 days ago" +%s)" ] \
+            && [ "$(date -u -d "$day" +%s)" -le "$now" ]; then
+            echo "Latest altstrument update: the $day discover run."
+          else
+            day=$(date -u -d "@$due" +%F)
+            echo "No recent altstrument update found; dated $day, the day this run was due."
+          fi
+          echo "DIGEST_DAY=$day" >> "$GITHUB_ENV"
 
       - name: Load the previous run's state
         env:
