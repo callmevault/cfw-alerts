@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"c5c6e88d00b38ea223917eb1f0053c3a\"",
+"catalog_etag": "W/\"e87fde64a325cb61804aaab93ae20b58\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -102,6 +102,7 @@
 "chase-bliss-chompi",
 "chase-bliss-lost-and-found",
 "chase-bliss-mood-mkii",
+"clavia-nord-lead-4",
 "clavia-nord-lead-a1",
 "cleveland-hothouse",
 "cre8audio-east-beast",
@@ -394,6 +395,7 @@
 "rossum-electro-music-sp-1200",
 "sega-master-system-game-gear",
 "sega-mega-drive",
+"sequential-prophet-12",
 "sequential-prophet-6",
 "sequential-prophet-600",
 "sequential-prophet-rev4",
@@ -800,6 +802,9 @@
 "v2.0.0",
 "v2.0.1"
 ],
+"ableton-move/deforme": [
+"master @ 4de73db"
+],
 "ableton-move/denis": [
 "v0.1.0",
 "v0.1.1",
@@ -920,6 +925,9 @@
 "ableton-move/krautdrums": [
 "v0.1.0",
 "v0.1.1"
+],
+"ableton-move/kwahzolin": [
+"v0.2.7"
 ],
 "ableton-move/livechopper": [
 "v0.10.0",
@@ -1715,6 +1723,9 @@
 "v0.4.0",
 "v0.4.1"
 ],
+"ableton-move/ultimate-midi-controller": [
+"main @ 4ee514e"
+],
 "ableton-move/verglas": [
 "v1.2.3",
 "v1.2.4",
@@ -1934,6 +1945,7 @@
 "v0.2.0"
 ],
 "akai-force/fm1exxl": [
+"v0.1.13",
 "v0.1.5",
 "v0.1.9"
 ],
@@ -2155,6 +2167,22 @@
 "v0.0.3-test",
 "v0.0.4-test"
 ],
+"akai-mpc-sample/gridzilla": [
+"1.2.9"
+],
+"akai-mpc-sample/gridzilla-1-4": [
+"v1.4.0"
+],
+"akai-mpc-sample/henryskillz-dsb": [
+"v0.3.0",
+"v0.4.0",
+"v0.5.0",
+"v0.6.0",
+"v0.6.1",
+"v0.7.0",
+"v0.7.1",
+"v0.8.0"
+],
 "akai-mpc-sample/jiant-fm": [
 "ports-V10.8.48-mpc1",
 "ports-V10.8.92-mpc1",
@@ -2212,6 +2240,15 @@
 "v0.9.0",
 "v0.9.1"
 ],
+"akai-mpc-sample/mp-selector": [
+"v1.0.1",
+"v1.1.0",
+"v1.2.0",
+"v1.2.1",
+"v1.2.2",
+"v1.3.0",
+"v1.3.1"
+],
 "akai-mpc-sample/mpc-minimod": [
 "0.10.0",
 "0.11.0",
@@ -2252,6 +2289,15 @@
 "akai-mpc-sample/sample-base": [
 "v0.1.0"
 ],
+"akai-mpc-sample/sampleboot": [
+"v1.0.0",
+"v1.0.1",
+"v1.0.2",
+"v1.0.3",
+"v1.0.4",
+"v1.0.5",
+"v1.0.6"
+],
 "akai-mpc-sample/sampqol-os": [
 "v0.1.4.7",
 "v0.1.4.8",
@@ -2262,7 +2308,11 @@
 "v0.4.0",
 "v0.4.2",
 "v0.5.0",
-"v0.5.1"
+"v0.5.1",
+"v0.5.2"
+],
+"akai-mpc-sample/touch-sample": [
+"v0.7.1"
 ],
 "akai-mpc-sample/virtual-mpc-sample": [
 "main @ 15f732c",
@@ -2402,7 +2452,9 @@
 "anbernic-rg35xx/d-trk": [
 "v2.0.0",
 "v2.1.1",
-"v2.2.0"
+"v2.2.0",
+"v2.2.1",
+"v2.2.2"
 ],
 "anbernic-rg35xx/genvolve": [
 "main @ 03ea2bb",
@@ -2584,7 +2636,8 @@
 "v1_8_4",
 "v1_8_5",
 "v1_8_6",
-"v1_8_7"
+"v1_8_7",
+"v1_8_8"
 ],
 "axs-instruments-4-tme/4-tme-flasher": [
 "v16.0 beta"
@@ -2662,7 +2715,8 @@
 "v1.2.2"
 ],
 "befaco-lich/openware": [
-"v22.5.0"
+"v22.5.0",
+"v22.6.0"
 ],
 "behringer-aq64l/aq64l-demo": [
 "v0.1.0"
@@ -3113,6 +3167,9 @@
 "chase-bliss-mood-mkii/midi-studio": [
 "main @ f419346"
 ],
+"clavia-nord-lead-4/nl4-mpe": [
+"main @ f8551ab"
+],
 "clavia-nord-lead-a1/lead-a1-emu": [
 "main @ 2b45ae1",
 "main @ 463c286",
@@ -3231,7 +3288,9 @@
 "v1.1.0",
 "v2.0.0",
 "v2.1.1",
-"v2.2.0"
+"v2.2.0",
+"v2.2.1",
+"v2.2.2"
 ],
 "designburg-vibe-fm-mk1/echofield-vibe": [
 "v1.0.0"
@@ -3412,6 +3471,7 @@
 ],
 "electrosmith-daisy-patch/eurorack-blocks": [
 "main @ 005fccb",
+"main @ 28604bc",
 "main @ 35126eb",
 "main @ 404085a",
 "main @ 455059a",
@@ -3799,7 +3859,11 @@
 "master @ 2f7f0c4"
 ],
 "elektron-analog-rytm/rytm-mods-src": [
-"Mods 0000-0015"
+"Mods 0000-0015",
+"main @ 71f1ce1"
+],
+"elektron-analog-rytm/rytm-rs": [
+"main @ 5638457"
 ],
 "elektron-analog-rytm/rytm1-mods": [],
 "elektron-analog-rytm/sidecar-expander": [
@@ -3815,6 +3879,20 @@
 "v0.5.1.2",
 "v0.5.2",
 "v0.5.3"
+],
+"elektron-analog-rytm/trig-seedr": [
+"v0.4.0",
+"v0.4.1",
+"v0.5.0",
+"v0.5.1",
+"v0.6.0",
+"v0.7.0",
+"v0.7.1",
+"v0.8.0",
+"v0.9.0"
+],
+"elektron-digitakt-ii/digi-macro": [
+"main @ ac5c237"
 ],
 "elektron-digitakt-ii/digimod": [
 "0.1.0",
@@ -3904,6 +3982,9 @@
 "3.3.6",
 "3.3.7"
 ],
+"elektron-digitakt/rouletrro": [
+"main @ 3f7a833"
+],
 "elektron-digitakt/screendump": [
 "main @ 33e2888"
 ],
@@ -3912,6 +3993,12 @@
 ],
 "elektron-digitone-ii/digiglide": [
 "beta-35"
+],
+"elektron-digitone-ii/digirust": [
+"v1.2.0",
+"v1.3.0",
+"v1.4.0",
+"v1.6.0"
 ],
 "elektron-digitone-ii/digitone-2-modding-skill": [
 "main @ bf003cf"
@@ -3925,6 +4012,9 @@
 "v0.2.0",
 "v0.2.1",
 "v0.3.0"
+],
+"elektron-digitone-ii/dn2-dt2-firmware-research": [
+"main @ 952662e"
 ],
 "elektron-digitone-ii/dn2-firmware-explore": [
 "lfolength"
@@ -3945,6 +4035,7 @@
 "main @ 8b6bfa0",
 "main @ 9270521",
 "main @ 9c894bf",
+"main @ 9cafcbc",
 "main @ 9fb8d22",
 "main @ a31a932",
 "main @ a97c8da",
@@ -4017,6 +4108,9 @@
 "elektron-digitone/elektron-mods": [
 "main @ fe22cb2"
 ],
+"elektron-digitone/taktone": [
+"main @ b184fd2"
+],
 "elektron-digitone/tone-fx": [
 "v3.1i",
 "v3.2a",
@@ -4030,6 +4124,7 @@
 "kick2-v0.9"
 ],
 "elektron-machinedrum/drelva-usr-machines": [
+"main @ 4b7cdaa",
 "main @ 52624de"
 ],
 "elektron-machinedrum/elektron-sysex-to-midi": [
@@ -4048,7 +4143,8 @@
 "mdmm-v0.1.0-alpha.13",
 "mdmm-v0.1.0-alpha.14",
 "mdmm-v0.1.0-alpha.15",
-"mdmm-v0.1.0-alpha.16"
+"mdmm-v0.1.0-alpha.16",
+"mdmm-v0.1.0-alpha.17"
 ],
 "elektron-machinedrum/kitbasher": [
 "main @ d965da3"
@@ -4160,6 +4256,7 @@
 "main @ 5b9c2e2",
 "main @ 5c69907",
 "main @ 74b8012",
+"main @ 81c5d76",
 "main @ 83f8b5c",
 "main @ 9f7a49a",
 "main @ a656219",
@@ -4227,6 +4324,9 @@
 "main @ ef36175",
 "main @ f1f8f37"
 ],
+"elektron-octatrack/octa-bt-pt": [
+"main @ e970dd0"
+],
 "elektron-octatrack/octa-panel": [
 "octatrick-2.9"
 ],
@@ -4262,6 +4362,9 @@
 "elektron-octatrack/octachainer2": [
 "v2.0.0"
 ],
+"elektron-octatrack/octadraw": [
+"v0.13"
+],
 "elektron-octatrack/octamax": [
 "2.0 BETA",
 "dual256-v1"
@@ -4285,6 +4388,12 @@
 "MKI hardware-tested builds"
 ],
 "elektron-octatrack/octemu": [],
+"elektron-octatrack/ot-mods": [
+"main @ 10d8fcc"
+],
+"elektron-octatrack/otype": [
+"main @ 8f4773b"
+],
 "elektron-octatrack/passos": [
 "v1.0"
 ],
@@ -4299,6 +4408,7 @@
 "main @ 20111aa",
 "main @ 3865c4b",
 "main @ 48e870a",
+"main @ 4f21356",
 "main @ 59f19ef",
 "main @ 5b2d637",
 "main @ 68bac0d",
@@ -4378,6 +4488,9 @@
 "elektron-tonverk/tv7-js": [
 "main @ e68233a"
 ],
+"elektron-tools/analog-emu": [
+"main @ 2ac0f1f"
+],
 "elektron-tools/digi-roll": [
 "main @ 184f0d3",
 "main @ aa22ced",
@@ -4398,6 +4511,7 @@
 "main @ 1fa1597",
 "main @ 257a377",
 "main @ 294f8c1",
+"main @ 3ce81f7",
 "main @ 4e09d74",
 "main @ 50c1019",
 "main @ 5f6be83",
@@ -4489,6 +4603,7 @@
 "main @ 5de79e0",
 "main @ 90ef0d9",
 "main @ c3f200f",
+"main @ d45b3d5",
 "main @ dca0a44"
 ],
 "erica-synths-lxr-02/lxr02-editor": [
@@ -4537,6 +4652,9 @@
 "erica-synths-lxr-drum-module/rmx-0": [
 "v1.0",
 "v1.0.1"
+],
+"erica-synths-lxr-drum-module/rxl-20": [
+"v1.0"
 ],
 "erica-synths-lxr-drum-module/shard": [
 "v0.4",
@@ -4620,7 +4738,8 @@
 "v2.67.0",
 "v2.67.1",
 "v2.68.0",
-"v2.68.1"
+"v2.68.1",
+"v2.69.0"
 ],
 "expert-sleepers-disting-nt/widesmearnt": [
 "v2026.10.17",
@@ -4734,7 +4853,8 @@
 "v0.2.3"
 ],
 "hermetic-modular-alchemy-lab/paradox": [
-"v0.2.0"
+"v0.2.0",
+"v0.2.1"
 ],
 "hermetic-modular-alchemy-lab/relay": [
 "release @ 95835b8"
@@ -4837,7 +4957,8 @@
 "3.8"
 ],
 "korg-drumlogue/fluyt": [
-"v0.9"
+"v0.9",
+"v1.0"
 ],
 "korg-drumlogue/frostmod-audio-drumlogue-synths": [
 "Riffline 1.0.1"
@@ -4918,7 +5039,8 @@
 "main @ 806f08b"
 ],
 "korg-microkorg-2/fluyt": [
-"v0.9"
+"v0.9",
+"v1.0"
 ],
 "korg-microkorg/po-chain-microkorg-tool": [
 "main @ 6d0f1d9"
@@ -5412,6 +5534,8 @@
 "v0.106.0",
 "v0.107.0",
 "v0.108.0",
+"v0.109.0",
+"v0.110.0",
 "v0.50.0",
 "v0.58.0",
 "v0.58.1",
@@ -5546,7 +5670,8 @@
 "v1.0.1",
 "v1.1.0",
 "v1.2.0",
-"v1.3.0"
+"v1.3.0",
+"v1.4.0"
 ],
 "line-6-hx-effects/hx-ia-generator": [
 "master @ 4df1448",
@@ -5812,7 +5937,8 @@
 "v0.3.0",
 "v0.4.0",
 "v0.4.1",
-"v0.5.0"
+"v0.5.0",
+"v0.6.0"
 ],
 "m-vave-blackbox/esp32-s3-blackbox-controller": [
 "main @ 924cf5d"
@@ -5891,8 +6017,18 @@
 "main @ a1e164e",
 "main @ a95eed1"
 ],
+"m-vave-cube-baby/aurora-rig": [
+"v1.1.0",
+"v1.1.1",
+"v1.2.0",
+"v1.3.0",
+"v1.4.0"
+],
 "m-vave-cube-baby/cube-baby-studio": [
 "main @ 5035721"
+],
+"m-vave-cube-baby/cube-baby-studio-macos": [
+"main @ 082f7f1"
 ],
 "m-vave-cube-baby/cube-live": [
 "1.0.0"
@@ -6005,7 +6141,8 @@
 ],
 "m-vave-fm-1/agent-felucca": [
 "v0.1.0",
-"v0.2.0"
+"v0.2.0",
+"v0.2.1"
 ],
 "m-vave-fm-1/aisling": [
 "0.1",
@@ -6025,7 +6162,8 @@
 "1.6",
 "1.6.1",
 "1.7",
-"1.8"
+"1.8",
+"1.8.2"
 ],
 "m-vave-fm-1/aisling-fx1": [
 "1.0",
@@ -6113,6 +6251,10 @@
 "0.9.3",
 "0.9.5-experimental.29"
 ],
+"m-vave-fm-1/android-usb-midi-bridge": [
+"1.4",
+"1.5"
+],
 "m-vave-fm-1/andromeda": [
 "1.8.2-an1-r4",
 "1.8.2-an2-r5",
@@ -6122,10 +6264,11 @@
 "m-vave-fm-1/anemoia": [
 "0.1",
 "1.0",
-"1.1"
+"1.1",
+"1.2"
 ],
 "m-vave-fm-1/anthem": [
-"main @ e584892"
+"0.1.7"
 ],
 "m-vave-fm-1/april-os": [
 "1.1"
@@ -6228,7 +6371,8 @@
 "1.8.3",
 "1.8.4",
 "1.8.5",
-"1.8.6"
+"1.8.6",
+"1.8.7"
 ],
 "m-vave-fm-1/arp-attack": [
 "1.0.0",
@@ -6592,7 +6736,10 @@
 "2.2.3",
 "2.3.0",
 "2.3.1",
-"2.3.2"
+"2.3.2",
+"2.4.0",
+"2.4.1",
+"2.4.2"
 ],
 "m-vave-fm-1/boardwalk": [
 "0.9",
@@ -6611,7 +6758,8 @@
 "0.1",
 "0.2",
 "0.3",
-"0.4"
+"0.4",
+"0.4.1"
 ],
 "m-vave-fm-1/bonbloop": [
 "1.0",
@@ -6657,6 +6805,9 @@
 "m-vave-fm-1/bop-1": [
 "0.1.0",
 "1.0.0"
+],
+"m-vave-fm-1/boreal": [
+"main @ bffe725"
 ],
 "m-vave-fm-1/bossa-lounge": [
 "1.0"
@@ -6713,6 +6864,9 @@
 "m-vave-fm-1/bunker-evolved": [
 "1.0.0",
 "1.0.0-rc2"
+],
+"m-vave-fm-1/buoy": [
+"v0.2.1"
 ],
 "m-vave-fm-1/burger-studio-fm-1": [
 "1.8.2-bs10",
@@ -6973,6 +7127,9 @@
 "0.9",
 "0.9.1"
 ],
+"m-vave-fm-1/chordlooper-companion": [
+"main @ dc8d34a"
+],
 "m-vave-fm-1/chords": [
 "main @ 6e2162e",
 "main @ 73933a6"
@@ -7014,7 +7171,8 @@
 "main @ 9de1db1",
 "main @ a4cfd69",
 "main @ b4f5ad0",
-"main @ d301031"
+"main @ d301031",
+"main @ ed63285"
 ],
 "m-vave-fm-1/clepsydra": [
 "0.1.1",
@@ -7294,6 +7452,9 @@
 "0.4.24",
 "0.4.25"
 ],
+"m-vave-fm-1/derelict": [
+"v0.1"
+],
 "m-vave-fm-1/desert-island": [
 "1.0-beta1",
 "1.0-beta2"
@@ -7334,6 +7495,7 @@
 "v0.5.1"
 ],
 "m-vave-fm-1/doinua": [
+"main @ 0f589d7",
 "main @ 1a8267e",
 "main @ 2217baf",
 "main @ 334c5d8",
@@ -7377,7 +7539,8 @@
 "1.1.4",
 "1.1.6",
 "1.1.7",
-"1.1.8"
+"1.1.8",
+"1.1.9"
 ],
 "m-vave-fm-1/dreadnought": [
 "0.1",
@@ -7402,6 +7565,7 @@
 "1.0.1"
 ],
 "m-vave-fm-1/drelva-vave": [
+"main @ 2af6c1b",
 "main @ 6b42502"
 ],
 "m-vave-fm-1/drift": [
@@ -7409,7 +7573,8 @@
 "0.9",
 "0.9.1",
 "0.9.6",
-"1.1.0"
+"1.1.0",
+"1.1.1"
 ],
 "m-vave-fm-1/drift-omnichord": [
 "main @ 6cfac70"
@@ -7451,10 +7616,15 @@
 "0.2.3",
 "0.2.4",
 "0.9",
+"0.9.10",
 "0.9.5",
 "0.9.6",
 "0.9.7",
-"0.9.8"
+"0.9.8",
+"0.9.9"
+],
+"m-vave-fm-1/dsb-fm1": [
+"dsb-fm1-v0.3-lab"
 ],
 "m-vave-fm-1/dub-1": [
 "1.0.0",
@@ -7838,6 +8008,9 @@
 "m-vave-fm-1/felucca-tuttidaw": [
 "main @ a4a4a6d"
 ],
+"m-vave-fm-1/felucca-vst": [
+"main @ 91addee"
+],
 "m-vave-fm-1/fernbedienung": [
 "1.0",
 "1.1",
@@ -7847,6 +8020,7 @@
 "0.4",
 "0.5",
 "0.6",
+"0.7",
 "v0.5"
 ],
 "m-vave-fm-1/fikh-s": [
@@ -7891,7 +8065,8 @@
 "0.3",
 "0.3.1",
 "0.3.2",
-"0.4.0"
+"0.4.0",
+"0.4.1"
 ],
 "m-vave-fm-1/flipper-fm1-recovery": [
 "main @ df88b86"
@@ -7970,7 +8145,9 @@
 "1.1.3",
 "1.1.4",
 "1.1.5",
-"1.2.0"
+"1.2.0",
+"1.3.0",
+"1.3.1"
 ],
 "m-vave-fm-1/fm-23": [
 "main @ 349c065",
@@ -8088,6 +8265,7 @@
 "main @ 340fc5c",
 "main @ 41299ee",
 "main @ 4661d71",
+"main @ 6f72f55",
 "main @ 80b8d9b",
 "main @ 96ccac1",
 "main @ b4de61f",
@@ -8111,6 +8289,9 @@
 ],
 "m-vave-fm-1/fm1-amy": [
 "0.1.0"
+],
+"m-vave-fm-1/fm1-android": [
+"main @ be7a89a"
 ],
 "m-vave-fm-1/fm1-arduino-rescue": [
 "main @ 846c224"
@@ -8199,6 +8380,7 @@
 "1.3.49",
 "1.3.5",
 "1.3.50",
+"1.3.51",
 "1.3.6",
 "1.3.7",
 "1.3.8",
@@ -8215,6 +8397,7 @@
 "main @ 952e461",
 "main @ 95325bf",
 "main @ 9e5daa5",
+"main @ aa3997a",
 "main @ dd7f9c0",
 "main @ e31ebb2",
 "main @ fd06920"
@@ -8252,6 +8435,7 @@
 "1.6.25",
 "1.6.26",
 "1.6.27",
+"1.6.28",
 "1.6.3",
 "1.6.4",
 "1.6.5",
@@ -8345,7 +8529,8 @@
 "m-vave-fm-1/fm1-composer": [
 "1.0.0-rc1",
 "1.0.0-rc2",
-"1.0.0-rc3"
+"1.0.0-rc3",
+"2.0.0"
 ],
 "m-vave-fm-1/fm1-conduit": [
 "0.2.0",
@@ -8359,7 +8544,9 @@
 "0.5.3",
 "0.5.4",
 "0.5.5",
-"0.5.6"
+"0.5.6",
+"0.5.7",
+"0.5.8"
 ],
 "m-vave-fm-1/fm1-core-platform": [
 "main @ d024ad3"
@@ -8393,8 +8580,9 @@
 "main @ 0ecd189"
 ],
 "m-vave-fm-1/fm1-desktop": [
-"main @ 66a7ad3",
-"main @ 7bb4e09"
+"main @ 4273f33",
+"main @ 7bb4e09",
+"v0.1.0"
 ],
 "m-vave-fm-1/fm1-dev-wiki": [
 "master @ 2b8de04",
@@ -8408,7 +8596,8 @@
 "master @ 9cf46fb",
 "master @ d27d507",
 "master @ d4a34f7",
-"master @ d68af6d"
+"master @ d68af6d",
+"master @ deed59d"
 ],
 "m-vave-fm-1/fm1-dock": [
 "0.4",
@@ -8440,6 +8629,9 @@
 "m-vave-fm-1/fm1-drift": [
 "drift @ 5cc6483",
 "drift @ fc1c499"
+],
+"m-vave-fm-1/fm1-drum": [
+"v0.1.0"
 ],
 "m-vave-fm-1/fm1-drum-os": [
 "1.0.0"
@@ -8517,13 +8709,16 @@
 "1.3.0"
 ],
 "m-vave-fm-1/fm1-felucca-pi": [
-"main @ 36d9da7"
+"main @ 807426a"
 ],
 "m-vave-fm-1/fm1-field": [
 "main @ 475fa10"
 ],
 "m-vave-fm-1/fm1-firmware-atlas": [
 "main @ 8cec848"
+],
+"m-vave-fm-1/fm1-firmware-build-image": [
+"main @ 821aafb"
 ],
 "m-vave-fm-1/fm1-firmware-collection": [
 "builds-20261108-31",
@@ -8560,6 +8755,7 @@
 "main @ ac7e957"
 ],
 "m-vave-fm-1/fm1-flasher-ashtonwallen": [
+"main @ 197c500",
 "main @ 5df0f89",
 "main @ 96a30b9",
 "main @ be47176",
@@ -8583,6 +8779,9 @@
 ],
 "m-vave-fm-1/fm1-games": [
 "main @ dd6808d"
+],
+"m-vave-fm-1/fm1-gk": [
+"gk-sd @ 1459bbe"
 ],
 "m-vave-fm-1/fm1-gm": [
 "0.8.0",
@@ -8664,6 +8863,7 @@
 "main @ c89903c",
 "main @ cb6e8e0",
 "main @ d76f8fe",
+"main @ dccd216",
 "main @ e3005ea"
 ],
 "m-vave-fm-1/fm1-installer": [
@@ -8738,7 +8938,8 @@
 "main @ b1e1804",
 "main @ b8d126a",
 "main @ e5c7427",
-"main @ e933527"
+"main @ e933527",
+"main @ eabfa1f"
 ],
 "m-vave-fm-1/fm1-linux-update": [
 "main @ fa85094"
@@ -8889,6 +9090,9 @@
 "m-vave-fm-1/fm1-pocket-guitar": [
 "b1.6.1",
 "b1.6.2"
+],
+"m-vave-fm-1/fm1-pocket-lab": [
+"main @ d522f70"
 ],
 "m-vave-fm-1/fm1-pocket-mac": [
 "0.9.0",
@@ -9096,6 +9300,9 @@
 "m-vave-fm-1/fm1-transporter": [
 "v0.1.0"
 ],
+"m-vave-fm-1/fm1-transporter-multiboard": [
+"claude/fm1-dollatek-rp2040-3fe703 @ 36fadb1"
+],
 "m-vave-fm-1/fm1-trax": [
 "0.9.0",
 "0.9.1",
@@ -9131,6 +9338,9 @@
 "m-vave-fm-1/fm1-waveloop-kits": [
 "main @ 6ac3a98",
 "main @ cc3b8c0"
+],
+"m-vave-fm-1/fm1-web": [
+"main @ 6fad726"
 ],
 "m-vave-fm-1/fm1-wheel": [
 "0.2.1",
@@ -9229,7 +9439,8 @@
 "v3.86-lab",
 "v3.87-lab",
 "v3.88-lab",
-"v3.89-lab"
+"v3.89-lab",
+"v3.90-lab"
 ],
 "m-vave-fm-1/fm1droid": [
 "0.2.0",
@@ -9337,7 +9548,8 @@
 "0.4.2"
 ],
 "m-vave-fm-1/fmop-1": [
-"main @ 3e8f0a0"
+"main @ 3e8f0a0",
+"main @ eee32a4"
 ],
 "m-vave-fm-1/fmtribe": [
 "0.1-alpha",
@@ -9378,7 +9590,8 @@
 "build-20261203-29",
 "build-20261204-30",
 "build-20261205-31",
-"build-20261206-32"
+"build-20261206-32",
+"build-20261207-33"
 ],
 "m-vave-fm-1/fmy262": [
 "0.8.1",
@@ -9469,7 +9682,13 @@
 "v1.13",
 "v1.14",
 "v1.15",
-"v2.00"
+"v2.00",
+"v2.10",
+"v2.20",
+"v2.30",
+"v2.40",
+"v2.50",
+"v2.60"
 ],
 "m-vave-fm-1/frasil": [
 "1.0",
@@ -9589,6 +9808,10 @@
 "v0.8-beta",
 "v0.9-beta"
 ],
+"m-vave-fm-1/gb-1": [
+"v0.2",
+"v0.3"
+],
 "m-vave-fm-1/gen-fm1": [
 "main @ 28acafa"
 ],
@@ -9670,7 +9893,9 @@
 "0.3"
 ],
 "m-vave-fm-1/gm-1": [
-"v0.5.1"
+"v0.5.1",
+"v0.6",
+"v0.6.1"
 ],
 "m-vave-fm-1/gnomad": [
 "v1.0.0-r12"
@@ -9715,6 +9940,9 @@
 "0.0.61",
 "0.0.87",
 "0.0.95"
+],
+"m-vave-fm-1/gravitone-prism": [
+"master @ 40f5556"
 ],
 "m-vave-fm-1/gridlight": [
 "0.1"
@@ -9764,7 +9992,8 @@
 "1.4.2",
 "1.4.3",
 "1.5.0",
-"1.6.0"
+"1.6.0",
+"1.7.0"
 ],
 "m-vave-fm-1/gwaan-1": [
 "0.2",
@@ -9803,6 +10032,9 @@
 "m-vave-fm-1/harmodin": [
 "v0.37",
 "v0.38.1"
+],
+"m-vave-fm-1/hate-fm1": [
+"main @ 844d6db"
 ],
 "m-vave-fm-1/haunted-fm1": [
 "0.1"
@@ -9938,6 +10170,7 @@
 "1.0b build 3124"
 ],
 "m-vave-fm-1/jamesos-cli": [
+"main @ 1264fcd",
 "main @ 3059112",
 "main @ f91319f"
 ],
@@ -10058,6 +10291,7 @@
 "1.2.0b",
 "1.2.10b",
 "1.2.11b",
+"1.2.12b",
 "1.2.1b",
 "1.2.2b",
 "1.2.3b",
@@ -10074,6 +10308,9 @@
 "0.5",
 "0.6",
 "0.7"
+],
+"m-vave-fm-1/kaoss-fm1-studio": [
+"main @ caf81e6"
 ],
 "m-vave-fm-1/karma": [
 "3.0",
@@ -10129,6 +10366,7 @@
 "2.8-kitten.12",
 "2.8-kitten.13",
 "2.8-kitten.14",
+"2.8-kitten.15",
 "2.8-kitten.2",
 "2.8-kitten.3",
 "2.8-kitten.4",
@@ -10156,7 +10394,8 @@
 "1.2.1"
 ],
 "m-vave-fm-1/knots": [
-"v0.3.1"
+"v0.3.1",
+"v0.3.2"
 ],
 "m-vave-fm-1/ko-bass": [
 "main @ a14f088"
@@ -10324,7 +10563,8 @@
 ],
 "m-vave-fm-1/lofm-1": [
 "0.1.0",
-"0.2.0"
+"0.2.0",
+"0.3.0"
 ],
 "m-vave-fm-1/looching-2026": [
 "v1.0"
@@ -10396,6 +10636,7 @@
 "main @ 70109be"
 ],
 "m-vave-fm-1/love-fm1": [
+"main @ c28c015",
 "main @ d1e5761"
 ],
 "m-vave-fm-1/lowrey-fm": [
@@ -10506,7 +10747,10 @@
 "1.3",
 "1.3.1",
 "1.4",
-"1.5"
+"1.5",
+"1.5.1",
+"1.5.10",
+"1.5.9"
 ],
 "m-vave-fm-1/m1n1le55": [
 "0.31-grid-1"
@@ -10639,6 +10883,8 @@
 "1.36.4",
 "1.37.0",
 "1.37.1",
+"1.38.0",
+"1.39.0",
 "1.4.0",
 "1.5.0",
 "1.5.1",
@@ -10792,7 +11038,8 @@
 "midirain-fm1 @ cd03d42"
 ],
 "m-vave-fm-1/midnight-club": [
-"1.0"
+"1.0",
+"1.1"
 ],
 "m-vave-fm-1/mighty-arcade": [
 "1.0",
@@ -10812,6 +11059,9 @@
 "0.7",
 "0.8",
 "0.9"
+],
+"m-vave-fm-1/mimmlmomml-fm": [
+"1.0"
 ],
 "m-vave-fm-1/min-1": [
 "0.2",
@@ -10849,7 +11099,7 @@
 ],
 "m-vave-fm-1/minitraxfm": [
 "main @ 9dc1085",
-"main @ e1f7842",
+"main @ 9e8dc25",
 "main @ f1f7353"
 ],
 "m-vave-fm-1/mirage-fm1": [
@@ -11020,6 +11270,9 @@
 "0.7",
 "0.8"
 ],
+"m-vave-fm-1/moshpit": [
+"main @ 2f2dceb"
+],
 "m-vave-fm-1/moss-1": [
 "0.1-beta",
 "0.2-beta",
@@ -11149,7 +11402,7 @@
 "1.1.0"
 ],
 "m-vave-fm-1/nautilus": [
-"main @ 21cc0a2"
+"0.0.1"
 ],
 "m-vave-fm-1/ncc": [
 "0.1",
@@ -11159,6 +11412,12 @@
 "0.5",
 "0.6",
 "0.7"
+],
+"m-vave-fm-1/necroform": [
+"0.1.2",
+"v0.1.0",
+"v0.1.1",
+"v0.1.3"
 ],
 "m-vave-fm-1/neon": [
 "0.1",
@@ -11474,6 +11733,7 @@
 "main @ 77bcf17"
 ],
 "m-vave-fm-1/organvave": [
+"1.0.1",
 "main @ 2e5ea97",
 "main @ 472771e",
 "main @ 62ea63f",
@@ -11557,7 +11817,8 @@
 "1.1"
 ],
 "m-vave-fm-1/para-poly-800": [
-"v0.3"
+"v0.3",
+"v0.4"
 ],
 "m-vave-fm-1/patch-bay": [
 "1.0"
@@ -11671,6 +11932,9 @@
 "1.2.7",
 "1.2.9"
 ],
+"m-vave-fm-1/pitoresq-fm1": [
+"v0.1.2"
+],
 "m-vave-fm-1/playa": [
 "0.1"
 ],
@@ -11757,7 +12021,8 @@
 "0.1"
 ],
 "m-vave-fm-1/pro8": [
-"v0.2"
+"v0.2",
+"v0.3"
 ],
 "m-vave-fm-1/problem-6": [
 "v1.0",
@@ -11783,7 +12048,8 @@
 "0.4",
 "0.5",
 "0.6",
-"0.7"
+"0.7",
+"0.8"
 ],
 "m-vave-fm-1/prysm": [
 "0.2",
@@ -11805,7 +12071,8 @@
 "0.26",
 "0.27",
 "1.0",
-"1.1"
+"1.1",
+"1.2"
 ],
 "m-vave-fm-1/pulhra": [
 "1.5.1"
@@ -11958,6 +12225,8 @@
 "v3.3.29",
 "v3.3.3",
 "v3.3.30",
+"v3.3.34",
+"v3.3.38",
 "v3.3.5",
 "v3.3.6",
 "v3.3.7",
@@ -12139,6 +12408,10 @@
 "0.2",
 "0.2.1"
 ],
+"m-vave-fm-1/redoutable": [
+"v0.0.1",
+"v0.1.0"
+],
 "m-vave-fm-1/reed": [
 "v0.1.0"
 ],
@@ -12275,6 +12548,7 @@
 "0.8.0",
 "0.8.1",
 "0.8.2",
+"0.9.0",
 "v0.1.0"
 ],
 "m-vave-fm-1/rumiboard": [
@@ -12360,6 +12634,12 @@
 "0.3.1",
 "0.3.2",
 "0.3.3"
+],
+"m-vave-fm-1/scripture": [
+"V0.52",
+"V0.53",
+"V0.55",
+"V0.56"
 ],
 "m-vave-fm-1/seamonster-choir": [
 "v2.7.2-beta",
@@ -12450,7 +12730,14 @@
 "1.82",
 "1.83",
 "1.84",
-"1.85"
+"1.85",
+"1.86",
+"1.87",
+"1.88",
+"1.89",
+"1.90",
+"1.91",
+"1.92"
 ],
 "m-vave-fm-1/shruthi-fm1": [
 "main @ 119335b"
@@ -12509,6 +12796,11 @@
 "2.2.2",
 "3.0.0",
 "3.8.0"
+],
+"m-vave-fm-1/sillage-gtredlink": [
+"v1.8.14",
+"v1.9.0",
+"v2.0.0"
 ],
 "m-vave-fm-1/sim-fm-1-ios": [
 "v1.3.0",
@@ -12571,6 +12863,9 @@
 "main @ 8aa0a31"
 ],
 "m-vave-fm-1/slice64-fm": [],
+"m-vave-fm-1/slikk": [
+"0.1.0"
+],
 "m-vave-fm-1/slipway": [
 "1.0",
 "1.1.0",
@@ -12662,6 +12957,9 @@
 "1.7.9",
 "1.8.0"
 ],
+"m-vave-fm-1/sloop-ios-8trk": [
+"main @ ec3cfc5"
+],
 "m-vave-fm-1/sloop-ja": [
 "codex/ja-localization-sloop-2.6 @ c9db6be"
 ],
@@ -12734,6 +13032,11 @@
 "main @ 18b544e",
 "main @ b2886e3",
 "main @ ee417db"
+],
+"m-vave-fm-1/soundplant": [
+"0.9-beta2",
+"1.0.0",
+"1.0.1"
 ],
 "m-vave-fm-1/space-amb": [
 "0.1.16",
@@ -12813,11 +13116,12 @@
 ],
 "m-vave-fm-1/starfish": [
 "1.0.0",
-"main @ b9be3a7"
+"main @ 46ec6b3"
 ],
 "m-vave-fm-1/stazione-fm1": [
 "main @ 496938e",
 "main @ 698205e",
+"main @ 72e1f66",
 "main @ 775f5a3",
 "main @ 8a2bfe0"
 ],
@@ -12846,6 +13150,7 @@
 "m-vave-fm-1/studio-fm1": [
 "main @ 6e177e9",
 "main @ db2d4df",
+"main @ e3b8cad",
 "main @ f1a41bb"
 ],
 "m-vave-fm-1/studio-plieuw": [
@@ -12877,6 +13182,11 @@
 ],
 "m-vave-fm-1/synth-firmware": [
 "main @ 9f5f3ab"
+],
+"m-vave-fm-1/synth-spyglass-android": [
+"v1.0.1",
+"v1.0.2",
+"v1.0.3"
 ],
 "m-vave-fm-1/synthesthetic": [
 "0.1-beta",
@@ -12956,6 +13266,7 @@
 ],
 "m-vave-fm-1/technobox": [
 "main @ 38fe477",
+"main @ 482482a",
 "main @ 5043077"
 ],
 "m-vave-fm-1/teentaal": [
@@ -13013,12 +13324,16 @@
 "m-vave-fm-1/tether": [
 "1.0"
 ],
+"m-vave-fm-1/tether-terminal": [
+"main @ ef5e852"
+],
 "m-vave-fm-1/textura": [
 "0.2.5",
 "0.2.8",
 "0.2.9",
 "0.3.0",
-"0.3.1"
+"0.3.1",
+"0.3.2"
 ],
 "m-vave-fm-1/theory-1": [
 "1.0",
@@ -13035,7 +13350,11 @@
 "0.8",
 "0.9",
 "1.0",
-"1.1"
+"1.1",
+"1.2",
+"1.3",
+"1.4",
+"1.5"
 ],
 "m-vave-fm-1/threadboard": [
 "main @ a2c0977"
@@ -13108,7 +13427,8 @@
 "v0.96-opt",
 "v0.97-opt",
 "v0.98-opt",
-"v0.99-opt"
+"v0.99-opt",
+"v0.99.5-opt"
 ],
 "m-vave-fm-1/tour-sloop": [
 "main @ 10e9b88"
@@ -13310,7 +13630,8 @@
 "0.5",
 "0.5.1",
 "0.6.2",
-"0.6.3"
+"0.6.3",
+"0.7.1"
 ],
 "m-vave-fm-1/virtual-fm-1": [
 "0.10.0",
@@ -13341,7 +13662,8 @@
 "v0.4.6",
 "v0.4.7",
 "v0.4.8",
-"v0.4.9"
+"v0.4.9",
+"v0.5.0"
 ],
 "m-vave-fm-1/vizz": [
 "1.0",
@@ -13400,6 +13722,9 @@
 ],
 "m-vave-fm-1/wavescan": [
 "0.1"
+],
+"m-vave-fm-1/whywhywhy": [
+"v0.1.0"
 ],
 "m-vave-fm-1/wild": [
 "main @ 07976d1",
@@ -13484,6 +13809,9 @@
 "1.1",
 "1.2"
 ],
+"m-vave-fm-1/zen-lite": [
+"main @ e5112a6"
+],
 "m-vave-fm-1/zenith-1": [
 "1.0"
 ],
@@ -13509,7 +13837,7 @@
 "0.8.3"
 ],
 "m-vave-fm-1/zoomy": [
-"master @ 2d566c6"
+"master @ 975fb06"
 ],
 "m-vave-fm-1/zp12": [
 "2.1",
@@ -13572,6 +13900,7 @@
 "v0.1.0-beta.2",
 "v0.1.0-beta.3",
 "v0.1.0-beta.4",
+"v0.10.0",
 "v0.2.0-beta.1",
 "v0.2.0-beta.2",
 "v0.2.0-beta.3",
@@ -13593,7 +13922,8 @@
 "m-vave-smc-mixer/better-smc-mixer": [
 "v0.1.0",
 "v0.1.1",
-"v0.1.2"
+"v0.1.2",
+"v0.1.3"
 ],
 "m-vave-smc-mixer/mackie-control": [
 "v0.3.0",
@@ -13646,7 +13976,8 @@
 "v1.4.1",
 "v1.6",
 "v1.8",
-"v1.8.1"
+"v1.8.1",
+"v1.8.2"
 ],
 "m-vave-smk-37/amb-1-smk37": [
 "smk37-1.1"
@@ -13751,7 +14082,8 @@
 "tabby-v1.6",
 "tabby-v1.7",
 "tabby-v1.7.2",
-"tabby-v1.7.3"
+"tabby-v1.7.3",
+"tabby-v1.7.4"
 ],
 "m-vave-smk-37/clipper-pro": [
 "1.2",
@@ -13759,6 +14091,12 @@
 ],
 "m-vave-smk-37/clipper-smk37": [
 "smk37 @ 42cb76e"
+],
+"m-vave-smk-37/clipper-smk37-andrewrasta": [
+"v1.1-smk37.1"
+],
+"m-vave-smk-37/cs-1-smk37": [
+"v0.3.4-smk37.1"
 ],
 "m-vave-smk-37/dnbox": [
 "0.0.25.1",
@@ -13780,6 +14118,12 @@
 "m-vave-smk-37/felucca-smk37": [
 "smk37 @ b67312c"
 ],
+"m-vave-smk-37/fimba-1-smk37": [
+"v0.6-smk37.1"
+],
+"m-vave-smk-37/fm-106-smk37": [
+"v0.7-smk37.1"
+],
 "m-vave-smk-37/fm1-again-smk37": [
 "1.0.7"
 ],
@@ -13799,6 +14143,12 @@
 "m-vave-smk-37/ghoulbox-smk37": [
 "2.1"
 ],
+"m-vave-smk-37/golana-smk37": [
+"v1.2-smk37.1"
+],
+"m-vave-smk-37/grimm-smk37": [
+"v2.0-smk37.1"
+],
 "m-vave-smk-37/h1-smk37-elite": [
 "main @ 0be4324",
 "main @ e0186cd",
@@ -13807,20 +14157,36 @@
 "m-vave-smk-37/hello-smk37": [
 "0.1-beta"
 ],
+"m-vave-smk-37/hortator-smk37": [
+"v0.26-smk37.1"
+],
+"m-vave-smk-37/hyp-1-smk37": [
+"v1.5-smk37.1"
+],
 "m-vave-smk-37/infekt-smk37-elite": [
 "0.0.6",
 "0.0.7",
 "1.0.0",
 "1.0.4"
 ],
+"m-vave-smk-37/jangada-smk37": [
+"v1.0.1-smk37.1"
+],
 "m-vave-smk-37/jellybean-37": [
 "main @ e73b826"
+],
+"m-vave-smk-37/jiant-smk37-andrewrasta": [
+"V10.8.96-smk37.1",
+"v0.9.18-smk37.1"
 ],
 "m-vave-smk-37/ketch-smk37": [
 "smk37 @ 729fd54"
 ],
 "m-vave-smk-37/knobi-six": [
 "0.1"
+],
+"m-vave-smk-37/lcd-4-smk37": [
+"v0.1.2-smk37.1"
 ],
 "m-vave-smk-37/learn-mvave": [
 "main @ 4c2b915",
@@ -13830,6 +14196,9 @@
 "v0.1.11",
 "v0.1.14",
 "v0.1.5"
+],
+"m-vave-smk-37/loom-8-smk37": [
+"v0.14-smk37.1"
 ],
 "m-vave-smk-37/loupe": [
 "main @ 2d9b296",
@@ -13899,6 +14268,9 @@
 "0.3.0",
 "main @ c3debcd"
 ],
+"m-vave-smk-37/opn-1-smk37": [
+"v2.0.0-smk37.1"
+],
 "m-vave-smk-37/orbit-smk37": [
 "smk37-0.7.0"
 ],
@@ -13923,6 +14295,9 @@
 "c924d336",
 "da881124"
 ],
+"m-vave-smk-37/pigeon-smk37": [
+"v0.5.0-smk37.1"
+],
 "m-vave-smk-37/polly-smk37": [
 "smk37-0.4.1"
 ],
@@ -13943,6 +14318,9 @@
 "v3.5",
 "v3.5.2"
 ],
+"m-vave-smk-37/sid-1-smk37": [
+"v1.0.0-smk37.1"
+],
 "m-vave-smk-37/sir-broccoli": [
 "1.33.8"
 ],
@@ -13962,6 +14340,9 @@
 "mewcoder-v0.1",
 "mewcoder-v0.2",
 "mewcoder-v0.2.1"
+],
+"m-vave-smk-37/sloopdx-smk37": [
+"v4.0-smk37.1"
 ],
 "m-vave-smk-37/smk-dee": [
 "1.4.2-smk-dee-final",
@@ -13999,6 +14380,9 @@
 "main @ 5b839e3",
 "main @ c1b756b",
 "main @ ee31cdc"
+],
+"m-vave-smk-37/smk37-firmware-hub": [
+"main @ 9f16c3c"
 ],
 "m-vave-smk-37/smk37-firmware-manager": [
 "0.2.0"
@@ -14086,6 +14470,9 @@
 "main @ 1f5fde6",
 "main @ db49b5d"
 ],
+"m-vave-smk-37/tribe-smk37": [
+"v0.3-smk37.1"
+],
 "m-vave-smk-37/vector37": [
 "v0.3",
 "v0.3.1",
@@ -14102,6 +14489,9 @@
 ],
 "m-vave-smk-37/worship-smk37": [
 "build 5"
+],
+"m-vave-smk-37/x0x-rmx-smk37": [
+"v1.1.0-smk37.1"
 ],
 "m-vave-smk-37/x0x37": [
 "0.1 (old X0X37 repo)",
@@ -14286,6 +14676,9 @@
 "m5stack-cardputer/cardputer-fm1": [
 "main @ 11429e0"
 ],
+"m5stack-cardputer/cardputer-fm1-sampler": [
+"v0.3.0"
+],
 "m5stack-cardputer/cardputer-midi-controller": [
 "main @ 0c06e13"
 ],
@@ -14457,6 +14850,7 @@
 ],
 "m5stack-tab5/sloop-fm1-tab5": [
 "dev @ 17de290",
+"dev @ 3c487d8",
 "dev @ 47bfe92",
 "dev @ 4a0c4cc",
 "dev @ 6a9e8a9",
@@ -14513,6 +14907,7 @@
 "main @ f1cf619"
 ],
 "making-sound-machines-stolperbeats/tripwire": [
+"main @ 8a04c20",
 "main @ ad42f1b"
 ],
 "meeblip-anode/anode-firmware": [
@@ -14633,7 +15028,8 @@
 "v1.1.0",
 "v1.2.0",
 "v1.2.3",
-"v1.2.4"
+"v1.2.4",
+"v1.2.5"
 ],
 "modulove-a-ryth-matik/collision": [
 "0.1.0-beta.1"
@@ -15696,6 +16092,7 @@
 "v1.0"
 ],
 "nintendo-game-boy/gb-tracker": [
+"main @ 09e427a",
 "main @ 21b9e10",
 "main @ 619a7ca",
 "main @ a3da146",
@@ -16317,10 +16714,12 @@
 "v0.5.0",
 "v0.5.1",
 "v0.5.2",
-"v0.5.3"
+"v0.5.3",
+"v0.5.4"
 ],
 "polyend-play/moth-sdk": [
-"main @ be3d3a0"
+"main @ be3d3a0",
+"main @ c9fd9d4"
 ],
 "polyend-play/play-envyu": [
 "main @ 2199e43",
@@ -16623,7 +17022,9 @@
 ],
 "portmaster-compatible-handhelds/d-trk-rg351v": [
 "v2.1.1",
-"v2.2.0"
+"v2.2.0",
+"v2.2.1",
+"v2.2.2"
 ],
 "portmaster-compatible-handhelds/echofield-r36s": [
 "v2.0.0"
@@ -16646,6 +17047,7 @@
 "v0.9.9.4"
 ],
 "portmaster-compatible-handhelds/rhinotiger-r36s": [
+"V28",
 "alpha-1",
 "v15-alpha"
 ],
@@ -16978,6 +17380,7 @@
 ],
 "roland-tr-8s/libre-tr8s": [
 "main @ 211e211",
+"main @ 60d5881",
 "main @ 69714b4",
 "main @ a3bb06a",
 "main @ e87229a",
@@ -17068,6 +17471,9 @@
 ],
 "sega-mega-drive/smsggdj-link-esp32": [
 "main @ d217bde"
+],
+"sequential-prophet-12/p12-mpe": [
+"main @ a1c8762"
 ],
 "sequential-prophet-600/p600fw": [
 "Stable 2.0",
@@ -17184,7 +17590,8 @@
 "V1.3.3-CFW1.0.3",
 "V1.3.3-CFW1.1",
 "V1.3.3-CFW1.1.5",
-"V1.3.3-CFW1.5"
+"V1.3.3-CFW1.5",
+"V1.3.3-CFW1.5.1"
 ],
 "sonicake-pocket-master/pocket-master-interoperability-guide": [
 "main @ 7bff605"
@@ -17286,7 +17693,8 @@
 "0.2.0",
 "0.3.0",
 "0.4.0",
-"0.5.0"
+"0.5.0",
+"0.6.0"
 ],
 "sonicware-smpltrek/smpltrek-builder": [
 "v1.0.0"
@@ -17302,6 +17710,7 @@
 "main @ 3171cfc",
 "main @ 4146306",
 "main @ 4768bf3",
+"main @ 536471f",
 "main @ 5e52503",
 "main @ 62afffe",
 "main @ 8dda7db",
@@ -17675,7 +18084,8 @@
 "v0.1",
 "v0.2",
 "v0.3",
-"v0.4"
+"v0.4",
+"v0.5"
 ],
 "synthux-touch-2/clessidra": [
 "v0.1.0",
@@ -17710,6 +18120,7 @@
 "main @ 61e3c40",
 "main @ cec2741",
 "main @ e0b2259",
+"main @ e68608e",
 "main @ edba91a",
 "main @ f7938fe"
 ],
@@ -17780,7 +18191,8 @@
 ],
 "tasty-chips-gr-1/gr1-ui": [
 "0.1.1",
-"0.2.0"
+"0.2.0",
+"0.2.1"
 ],
 "tc-electronic-fireworx/fireworx-studio": [
 "main @ 8c80af8"
@@ -17862,6 +18274,7 @@
 "main @ 7c2bcbd",
 "main @ 9f561b4",
 "main @ afed897",
+"main @ b44a158",
 "main @ b6501e4",
 "main @ c24f9df",
 "main @ c2bd9ed",
@@ -18053,6 +18466,15 @@
 "v0.0.5",
 "v0.0.7"
 ],
+"teenage-engineering-op-xy/open-xy-bar-tools": [
+"v1.0.0",
+"v1.1.0",
+"v1.2.0",
+"v2.0.0"
+],
+"teenage-engineering-op-xy/opxy-cpu-warning": [
+"main @ e0116de"
+],
 "teenage-engineering-op-xy/opxy-drum-tool": [
 "main @ 84870b4"
 ],
@@ -18064,6 +18486,9 @@
 ],
 "teenage-engineering-op-xy/opxy-multisampler-preset-builder": [
 "main @ f672467"
+],
+"teenage-engineering-op-xy/opxy-performance-recorder": [
+"main @ 7f17dc7"
 ],
 "teenage-engineering-op-xy/opxy-stems": [
 "main @ e94b6f9"
@@ -18218,6 +18643,9 @@
 "build-96",
 "build-97"
 ],
+"trimui-brick/axt": [
+"0.6.1"
+],
 "trimui-brick/brickchord": [
 "v0.1.0-alpha",
 "v0.2.0-alpha",
@@ -18249,7 +18677,9 @@
 "trimui-brick/d-trk": [
 "v2.0.0",
 "v2.1.1",
-"v2.2.0"
+"v2.2.0",
+"v2.2.1",
+"v2.2.2"
 ],
 "trimui-brick/dronage-terminal": [
 "v2.3.0",
@@ -18258,6 +18688,9 @@
 "v3.2.0",
 "v3.5.0",
 "v3.5.1"
+],
+"trimui-brick/ernte": [
+"0.8.1"
 ],
 "trimui-brick/euclidtrack": [
 "v1.0.0",
@@ -18268,6 +18701,12 @@
 "v2.2.0",
 "v2.2.2",
 "v2.4.0"
+],
+"trimui-brick/fundus": [
+"1.0.1"
+],
+"trimui-brick/gleis": [
+"0.11"
 ],
 "trimui-brick/grainbrick": [
 "v1.0.0-beta.1",
@@ -18280,7 +18719,14 @@
 "v1.1.0",
 "v1.2.0"
 ],
+"trimui-brick/kette": [
+"6.0"
+],
+"trimui-brick/mimmlmomml": [
+"3.1.0"
+],
 "trimui-brick/mkplay": [
+"main @ 1ab85f0",
 "main @ 1d39920",
 "main @ 5f2ef13"
 ],
@@ -18301,6 +18747,21 @@
 ],
 "trimui-brick/polybrik": [
 "v1.0.0"
+],
+"trimui-brick/rekorder": [
+"1.3.1"
+],
+"trimui-brick/schleife": [
+"1.1"
+],
+"trimui-brick/spur": [
+"2.0"
+],
+"trimui-brick/stellwerk": [
+"1.0.1"
+],
+"trimui-brick/tracker": [
+"0.8.1"
 ],
 "ultra-palace-m0ss-101/m0ss-101-firmware": [
 "1.0",
@@ -18333,6 +18794,7 @@
 ],
 "valeton-gp-200/gp-200-firmware-mods": [
 "main @ 1c0d0c9",
+"main @ 4639a16",
 "main @ 7ed88e8",
 "main @ be78bb2"
 ],
@@ -18356,7 +18818,8 @@
 "valeton-gp-200/gp200-custom-editor": [
 "0.1",
 "0.2",
-"0.3"
+"0.3",
+"0.8"
 ],
 "valeton-gp-200/gp200-firmware-updater-win11": [
 "v0.1.0-beta.1"
@@ -18452,7 +18915,8 @@
 "master @ e865106"
 ],
 "valeton-gp-5/gp5-link": [
-"main @ 15b0e4c"
+"main @ 15b0e4c",
+"main @ 92160b0"
 ],
 "valeton-gp-5/gp5-ptbr": [
 "v1.0.6-ptbr.1"
@@ -18516,6 +18980,7 @@
 "main @ 1d7d669",
 "main @ 21e8839",
 "main @ 6ef03ad",
+"main @ 94a718c",
 "main @ 9671a48",
 "main @ a4f3ffe",
 "main @ f604238",
