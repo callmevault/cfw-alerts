@@ -3700,6 +3700,18 @@
    ],
    "releases": [
     {
+     "version": "2.1.1",
+     "date": "2026-12-12",
+     "url": "https://github.com/daemon-summoner/fm1-soundplant/releases/tag/v2.1.1",
+     "notes": "Updates documentation, Hub metadata, and 2.1 graphics for the 6-stage roguelike incremental RPG and adds an automated multi-site FM-1 release pipeline."
+    },
+    {
+     "version": "2.1.0",
+     "date": "2026-12-12",
+     "url": "https://github.com/daemon-summoner/fm1-soundplant/releases/tag/v2.1.0",
+     "notes": "Adds 8-preset editable Auto-Silk master bus (including LoFi Vinyl with signal-gated record dust), expands app flash slot to 0x9F000 with ~35 KB free, and syncs upstream LOOM-8 0.30+ MIDI sustain pedal (CC 64), CC 113-11…"
+    },
+    {
      "version": "2.0.0",
      "date": "2026-12-11",
      "url": "https://github.com/daemon-summoner/fm1-soundplant/releases/tag/v2.0.0",
