@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"cbfe7e13fc0c038c8db8866bbebc0ac0\"",
+"catalog_etag": "W/\"32dbd785311697a9ff3f54cfc078cbec\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -6845,6 +6845,7 @@
 "main @ 2b2e131",
 "main @ 476a4f0",
 "main @ 80adad3",
+"main @ c916166",
 "main @ c9c6707",
 "main @ e79a41f"
 ],
@@ -15207,8 +15208,15 @@
 ],
 "m-vave-fm-1/tater": [
 "main @ 29ec2ca",
+"main @ 7351253",
 "main @ a7e3675",
 "main @ d5eee22"
+],
+"m-vave-fm-1/tater-coralflower": [
+"8.0.1-c4dev9"
+],
+"m-vave-fm-1/tater-sloop": [
+"tater-sloop-2.8.5"
 ],
 "m-vave-fm-1/tavern": [
 "1.0",
@@ -20607,6 +20615,7 @@
 "ccr-4c421fa7-mbsoeg @ c82c972"
 ],
 "teenage-engineering-ep-133/ep-133-ko-ii-studio": [
+"main @ 6152652",
 "main @ 8b444c9"
 ],
 "teenage-engineering-ep-133/ep-133-project-export": [

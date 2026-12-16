@@ -1572,6 +1572,81 @@
    "latest": "v2.0.0",
    "first_release": "2026-12-15",
    "new_in_catalog": false
+  },
+  {
+   "id": "m-vave-fm-1/tater-coralflower",
+   "name": "TATER for CoralFlower 8.0.1",
+   "url": "https://altstrument.org/firmware/m-vave-fm-1/tater-coralflower",
+   "kind": "firmware",
+   "status": "active",
+   "quality": null,
+   "brick_risk": false,
+   "tags": [
+    "education",
+    "chords",
+    "ui",
+    "ai-assisted"
+   ],
+   "devices": [
+    {
+     "id": "m-vave-fm-1",
+     "name": "M-VAVE FM-1",
+     "manufacturer": "M-VAVE",
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     },
+     "role": "device"
+    }
+   ],
+   "summary": "CoralFlower 8.0.1 with the TATER lesson player built in: a 30-lesson course on playing chords, in English or French, with instructions on the FM-1 screen and each step checked before the lesson moves on.",
+   "latest": "8.0.1-c4dev9",
+   "first_release": "2026-12-15",
+   "new_in_catalog": false
+  },
+  {
+   "id": "m-vave-fm-1/tater-sloop",
+   "name": "TATER for SLOOP 2.8.5",
+   "url": "https://altstrument.org/firmware/m-vave-fm-1/tater-sloop",
+   "kind": "firmware",
+   "status": "active",
+   "quality": null,
+   "brick_risk": false,
+   "tags": [
+    "education",
+    "sequencer",
+    "groovebox",
+    "ui",
+    "ai-assisted"
+   ],
+   "devices": [
+    {
+     "id": "m-vave-fm-1",
+     "name": "M-VAVE FM-1",
+     "manufacturer": "M-VAVE",
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     },
+     "role": "device"
+    }
+   ],
+   "summary": "SLOOP 2.8.5 with the TATER lesson player built in: a 30-lesson course from a first drum beat to an arranged song, in English or French, with instructions on the FM-1 screen and each step checked before the lesson moves…",
+   "latest": "tater-sloop-2.8.5",
+   "first_release": "2026-12-15",
+   "new_in_catalog": false
   }
  ],
  "versions": [
@@ -4569,6 +4644,6 @@
    ]
   }
  ],
- "untagged_updates": 40,
+ "untagged_updates": 43,
  "hidden_by_filters": 0
 }
