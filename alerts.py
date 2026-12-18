@@ -453,6 +453,44 @@ def write_feed(feed_dir, record, repository=None):
     write_json(feed_dir / "feed.json", feed)
 
 
+# Dating: a digest is dated by altstrument's latest daily discovery run, which
+# altstrument commits once a day, worded "Add 39 entries and sweep releases from
+# the 2026-12-15 discover run" until 15 Dec 2026 and "Discovery run 2026-12-16:
+# 99 new entries, ..." since. Commits that only mention discover runs, such as
+# "Sync releases as the last step of a discover run", are not runs.
+RUN_FIRST = re.compile(r"^discover(?:y)? run\b", re.I)  # "Discovery run 2026-12-16: ..."
+DATE_THEN_RUN = re.compile(r"\b(\d{4}-\d{2}-\d{2})(?:\s+\S+){0,2}\s+discover(?:y)? run\b", re.I)  # "the 2026-12-15 discover run"
+ISO_DATE = re.compile(r"\b(\d{4}-\d{2}-\d{2})\b")
+MAX_RUN_AGE = 2  # days; altstrument has skipped at most two daily runs in a row
+WORDING_HINT = "If altstrument has changed how it words its daily commit, update RUN_FIRST or DATE_THEN_RUN in alerts.py."
+
+
+def discovery_day(commits, today):
+    """Return (date, sha) of altstrument's latest discovery run, from its newest
+    commits ("sha subject" lines, newest first). Stop with an error rather than
+    fall back to an older run or another date."""
+    for line in commits:
+        sha, _, subject = line.strip().partition(" ")
+        if RUN_FIRST.search(subject):
+            found = ISO_DATE.search(subject)
+        else:
+            found = DATE_THEN_RUN.search(subject)
+            if not found:
+                continue
+        try:
+            day = date.fromisoformat(found.group(1)) if found else None
+        except ValueError:
+            day = None
+        if day is None:
+            sys.exit(f"altstrument commit {sha} is a discovery run, but its date can't be read: "
+                     f"{subject!r}. {WORDING_HINT}")
+        if not today - timedelta(days=MAX_RUN_AGE) <= day <= today:
+            sys.exit(f"altstrument's latest discovery run found is dated {day} ({sha}: {subject!r}), "
+                     f"more than {MAX_RUN_AGE} days from today ({today}). {WORDING_HINT}")
+        return day, sha
+    sys.exit(f"None of altstrument's latest commits is a discovery run. {WORDING_HINT}")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--catalog", default=CATALOG_URL, help="URL or local path of catalog.json")
@@ -462,7 +500,16 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="do not update the state file")
     ap.add_argument("--day", type=date.fromisoformat, help="date of this digest, YYYY-MM-DD (default: today, UTC)")
     ap.add_argument("--feed", type=Path, help="folder for the JSON feed: feed.json and days/YYYY-MM-DD.json")
+    ap.add_argument("--discovery-day", type=Path, metavar="COMMITS",
+                    help="print the date of altstrument's latest discovery run, read from COMMITS "
+                         "(one line per commit, newest first: short sha, space, subject), and exit")
     args = ap.parse_args()
+    if args.discovery_day:
+        commits = args.discovery_day.read_text(encoding="utf-8").splitlines()
+        run_day, sha = discovery_day(commits, datetime.now(timezone.utc).date())
+        print(f"Latest altstrument update: the {run_day} discovery run ({sha}).", file=sys.stderr)
+        print(run_day.isoformat())
+        return
     day = args.day or datetime.now(timezone.utc).date()
 
     out, state_path = Path(args.out), Path(args.state)

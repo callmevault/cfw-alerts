@@ -14,7 +14,10 @@ GitHub often starts scheduled runs hours late and sometimes skips one, so the
 second and third runs are backups: when one of them finds something new, it
 adds it to that day's issue as a comment. An issue is dated by the altstrument
 update it reports, however late GitHub starts the run, and changes altstrument
-makes later that day go to the same issue. Each run compares the
+makes later that day go to the same issue. If the date of altstrument's latest
+update can't be read, for example because altstrument has changed how it words
+its daily commit, the run stops with an error before comparing anything, and
+the next run that can read it reports what was missed. Each run compares the
 catalog with the previous run's `state.json`, which is kept on the `state`
 branch, along with a [JSON feed](#json-feed) of the digests, so `main` holds
 only code.
