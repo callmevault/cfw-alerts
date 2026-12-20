@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"3e78574b29c74773c4cd9c4c352fce7a\"",
+"catalog_etag": "W/\"5b40fdfe2684196951477f0bf671ea22\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -20455,6 +20455,9 @@
 "music-thing-workshop-computer/25-utility-pair": [
 "1"
 ],
+"music-thing-workshop-computer/258-tyche": [
+"1.8.1"
+],
 "music-thing-workshop-computer/26-clockwork": [
 "1.0.0"
 ],
@@ -23115,7 +23118,8 @@
 "v1.1.0",
 "v1.2.0",
 "v1.5.0",
-"v1.5.1"
+"v1.6.0",
+"v1.6.1"
 ],
 "sonicware-smpltrek/enaga": [
 "0.1.0",

@@ -2372,6 +2372,42 @@
    "latest": "main @ 7790876",
    "first_release": "2026-07-04",
    "new_in_catalog": true
+  },
+  {
+   "id": "music-thing-workshop-computer/258-tyche",
+   "name": "Tyche",
+   "url": "https://altstrument.org/firmware/music-thing-workshop-computer/258-tyche",
+   "kind": "firmware",
+   "status": "active",
+   "quality": "established",
+   "brick_risk": false,
+   "tags": [
+    "sequencer",
+    "cv",
+    "cards"
+   ],
+   "devices": [
+    {
+     "id": "music-thing-workshop-computer",
+     "name": "Music Thing Modular Workshop System Computer",
+     "manufacturer": "Music Thing Modular",
+     "manufacturer_slug": "music-thing-modular",
+     "url": "https://altstrument.org/devices/music-thing-workshop-computer",
+     "category": "eurorack",
+     "image": {
+      "src": "/images/devices/music-thing-workshop-computer.jpg",
+      "style": "photo",
+      "credit": "Music Thing Modular",
+      "license": "manufacturer product image",
+      "source_url": "https://www.musicthing.co.uk/workshopsystem/"
+     },
+     "role": "device"
+    }
+   ],
+   "summary": "A probability-based sequencer: a little different each loop, but always your tune.",
+   "latest": "1.8.1",
+   "first_release": "2026-12-20",
+   "new_in_catalog": false
   }
  ],
  "versions": [
@@ -6138,6 +6174,57 @@
      "date": "2026-12-19",
      "url": "https://github.com/donpark2000/GP-200-GP-50-Patch-Manager/releases/tag/v1.3.3",
      "notes": "The installed app opens faster offline, waiting 1.5 seconds for the network before using the stored copy instead of about 5 seconds of blank window."
+    }
+   ]
+  },
+  {
+   "id": "sonicware-smpltrek/easydaw",
+   "name": "EasyDAW",
+   "url": "https://altstrument.org/firmware/sonicware-smpltrek/easydaw",
+   "kind": "firmware",
+   "status": "active",
+   "quality": null,
+   "brick_risk": false,
+   "tags": [
+    "groovebox",
+    "sequencer",
+    "beginner",
+    "synth-engine",
+    "sampler",
+    "looper",
+    "fx",
+    "cpp"
+   ],
+   "devices": [
+    {
+     "id": "sonicware-smpltrek",
+     "name": "Sonicware SmplTrek",
+     "manufacturer": "Sonicware",
+     "manufacturer_slug": "sonicware",
+     "url": "https://altstrument.org/devices/sonicware-smpltrek",
+     "category": "sampler",
+     "image": {
+      "src": "/images/devices/sonicware-smpltrek.webp",
+      "style": "photo",
+      "credit": "Sonicware",
+      "license": "manufacturer product image",
+      "source_url": "https://sonicware.jp/pages/smpltrek"
+     },
+     "role": "device"
+    }
+   ],
+   "releases": [
+    {
+     "version": "v1.6.1",
+     "date": "2026-12-20",
+     "url": "https://github.com/komak1983/easydaw/releases/tag/v1.6.1",
+     "notes": "Removes clicks between notes of close velocities and ignores double hits and faint ghost touches on the pads."
+    },
+    {
+     "version": "v1.6.0",
+     "date": "2026-12-20",
+     "url": "https://github.com/komak1983/easydaw/releases/tag/V1.6.0",
+     "notes": "Gives every track three menus, for the notes, the instrument and the track's sound, the last the same on all seven tracks, and adds kick ducking, a tempo-synced chopper, autopan, lo-fi, a sub octave on pianos and held s…"
     }
    ]
   }
