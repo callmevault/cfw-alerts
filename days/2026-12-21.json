@@ -8900,6 +8900,44 @@
    "latest": "main @ fd4b9c0",
    "first_release": "2026-12-20",
    "new_in_catalog": false
+  },
+  {
+   "id": "m-vave-fm-1/local",
+   "name": "LOCAL",
+   "url": "https://altstrument.org/firmware/m-vave-fm-1/local",
+   "kind": "firmware",
+   "status": "active",
+   "quality": null,
+   "brick_risk": false,
+   "tags": [
+    "generative",
+    "synthesizer",
+    "groovebox",
+    "midi",
+    "usb-audio"
+   ],
+   "devices": [
+    {
+     "id": "m-vave-fm-1",
+     "name": "M-VAVE FM-1",
+     "manufacturer": "M-VAVE",
+     "manufacturer_slug": "m-vave",
+     "url": "https://altstrument.org/devices/m-vave-fm-1",
+     "category": "synth",
+     "image": {
+      "src": "/images/devices/m-vave-fm-1.webp",
+      "style": "photo",
+      "credit": "M-VAVE",
+      "license": "manufacturer product image",
+      "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+     },
+     "role": "device"
+    }
+   ],
+   "summary": "Generative synth for the FM-1. Play a phrase and the band answers in the gaps. Each of four animated places has nine instruments, field recordings and its own Small Music Model running on the instrument.",
+   "latest": "1.0",
+   "first_release": "2026-12-22",
+   "new_in_catalog": false
   }
  ],
  "versions": [

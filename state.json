@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"2c3c97c22b6e6a13ca693af84d0045d5\"",
+"catalog_etag": "W/\"c0cd358536cea072da7452428dce2a55\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -15203,6 +15203,9 @@
 "0.9.97",
 "0.9.98",
 "0.9.99"
+],
+"m-vave-fm-1/local": [
+"1.0"
 ],
 "m-vave-fm-1/lof-1": [
 "0.0.61",
