@@ -137,6 +137,143 @@
    "entries": [
     "Preen 2040"
    ]
+  },
+  {
+   "id": "befaco-ark",
+   "name": "Befaco ARK",
+   "manufacturer": "Befaco",
+   "manufacturer_slug": "befaco",
+   "url": "https://altstrument.org/devices/befaco-ark",
+   "category": "eurorack",
+   "image": {
+    "src": "/images/devices/befaco-ark.webp",
+    "style": "photo",
+    "credit": "Befaco",
+    "license": "manufacturer product image",
+    "source_url": "https://www.befaco.org/ark/"
+   },
+   "tagline": "16-track Eurorack sequencer, synth and sampler in two modules",
+   "entries": [
+    "ARK firmware (official)",
+    "ARK web tools (official)"
+   ]
+  },
+  {
+   "id": "befaco-burst",
+   "name": "Befaco Burst",
+   "manufacturer": "Befaco",
+   "manufacturer_slug": "befaco",
+   "url": "https://altstrument.org/devices/befaco-burst",
+   "category": "eurorack",
+   "image": {
+    "src": "/images/devices/befaco-burst.webp",
+    "style": "photo",
+    "credit": "Befaco",
+    "license": "manufacturer product image",
+    "source_url": "https://www.befaco.org/burst-2/"
+   },
+   "tagline": "Trigger burst generator with distribution and probability",
+   "entries": [
+    "Burst firmware (official)"
+   ]
+  },
+  {
+   "id": "befaco-iroi",
+   "name": "Befaco Iroi",
+   "manufacturer": "Befaco",
+   "manufacturer_slug": "befaco",
+   "url": "https://altstrument.org/devices/befaco-iroi",
+   "category": "eurorack",
+   "image": {
+    "src": "/images/devices/befaco-iroi.webp",
+    "style": "photo",
+    "credit": "Befaco",
+    "license": "manufacturer product image",
+    "source_url": "https://www.befaco.org/iroi/"
+   },
+   "tagline": "Stereo effects module taken from the Oneiroi",
+   "entries": [
+    "Iroi patch (official)",
+    "Iroi V/Oct resonator (imagiag)"
+   ]
+  },
+  {
+   "id": "befaco-midi-thing-v2",
+   "name": "Befaco MIDI Thing v2",
+   "manufacturer": "Befaco",
+   "manufacturer_slug": "befaco",
+   "url": "https://altstrument.org/devices/befaco-midi-thing-v2",
+   "category": "eurorack",
+   "image": {
+    "src": "/images/devices/befaco-midi-thing-v2.webp",
+    "style": "photo",
+    "credit": "Befaco",
+    "license": "manufacturer product image",
+    "source_url": "https://www.befaco.org/midi-thing-v2/"
+   },
+   "tagline": "MIDI to CV converter with 12 assignable ports",
+   "entries": [
+    "Extracadian Rhythms",
+    "MIDI Thing 2 web configurator (official)"
+   ]
+  },
+  {
+   "id": "befaco-muxlicer",
+   "name": "Befaco Muxlicer",
+   "manufacturer": "Befaco",
+   "manufacturer_slug": "befaco",
+   "url": "https://altstrument.org/devices/befaco-muxlicer",
+   "category": "eurorack",
+   "image": {
+    "src": "/images/devices/befaco-muxlicer.webp",
+    "style": "photo",
+    "credit": "Befaco",
+    "license": "manufacturer product image",
+    "source_url": "https://www.befaco.org/muxlicer-2/"
+   },
+   "tagline": "Eight-step sequencer, gate generator and signal switch",
+   "entries": [
+    "Muxlicer firmware (official)"
+   ]
+  },
+  {
+   "id": "befaco-noise-plethora",
+   "name": "Befaco Noise Plethora",
+   "manufacturer": "Befaco",
+   "manufacturer_slug": "befaco",
+   "url": "https://altstrument.org/devices/befaco-noise-plethora",
+   "category": "eurorack",
+   "image": {
+    "src": "/images/devices/befaco-noise-plethora.webp",
+    "style": "photo",
+    "credit": "Befaco",
+    "license": "manufacturer product image",
+    "source_url": "https://www.befaco.org/noise-plethora/"
+   },
+   "tagline": "Digital noise generators with analogue filters",
+   "entries": [
+    "Noise Plethora firmware (official)",
+    "Noise Plethora Extended (HiDAl)"
+   ]
+  },
+  {
+   "id": "befaco-vcmc",
+   "name": "Befaco VCMC",
+   "manufacturer": "Befaco",
+   "manufacturer_slug": "befaco",
+   "url": "https://altstrument.org/devices/befaco-vcmc",
+   "category": "eurorack",
+   "image": {
+    "src": "/images/devices/befaco-vcmc.webp",
+    "style": "photo",
+    "credit": "Befaco",
+    "license": "manufacturer product image",
+    "source_url": "https://www.befaco.org/vcmc-2/"
+   },
+   "tagline": "MIDI controller with CV and gate inputs for each control",
+   "entries": [
+    "VCMC firmware (official)"
+   ]
   }
  ],
  "entries": [

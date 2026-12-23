@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"866b3ec6e4a261490dce705911b5953f\"",
+"catalog_etag": "W/\"5c75ad52bcb195d9d4789f784032ed4c\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -71,7 +71,14 @@
 "axs-instruments-weasel",
 "bastl-instruments-citadel",
 "bastl-instruments-kastle-2",
+"befaco-ark",
+"befaco-burst",
+"befaco-iroi",
 "befaco-lich",
+"befaco-midi-thing-v2",
+"befaco-muxlicer",
+"befaco-noise-plethora",
+"befaco-vcmc",
 "behringer-aq64l",
 "behringer-bcf2000",
 "behringer-bcr2000",
@@ -5305,6 +5312,27 @@
 "bastl-instruments-kastle-2/wave-bard": [
 "main @ a4a7a04"
 ],
+"befaco-ark/ark-firmware": [
+"v1.0",
+"v1.01",
+"v1.02",
+"v1.10"
+],
+"befaco-ark/ark-web-tools": [
+"v1.10"
+],
+"befaco-burst/burst-firmware": [
+"v1.1",
+"v1.1.1"
+],
+"befaco-iroi/iroi-patch": [
+"v1.0.0",
+"v1.0.1-beta"
+],
+"befaco-iroi/iroi-voct-resonator": [
+"v5",
+"v6"
+],
 "befaco-lich/lich-patcher": [
 "main @ 9e44802"
 ],
@@ -5316,6 +5344,25 @@
 "v22.5.0",
 "v22.6.0",
 "v23.0.0"
+],
+"befaco-midi-thing-v2/extracadian-rhythms": [
+"v1.0"
+],
+"befaco-midi-thing-v2/midi-thing-2-web-configurator": [
+"WebConfigRP2354 @ 43c02f3"
+],
+"befaco-muxlicer/muxlicer-firmware": [
+"v1.5",
+"v1.6_COMMUNITY"
+],
+"befaco-noise-plethora/noise-plethora-extended": [
+"v1.5-ext.1"
+],
+"befaco-noise-plethora/noise-plethora-firmware": [
+"v1.5"
+],
+"befaco-vcmc/vcmc-firmware": [
+"v1.4.1"
 ],
 "behringer-aq64l/aq64l-demo": [
 "v0.1.0"
