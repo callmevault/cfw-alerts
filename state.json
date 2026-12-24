@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"3053b79b396438812aa5b112d822cbd2\"",
+"catalog_etag": "W/\"7a0d06f9484c8012089df6cfca8d3a12\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -64,6 +64,7 @@
 "atov-faderpunk",
 "attowatt-i2c2midi",
 "audiofab-easy-spin",
+"audota-ave-100",
 "axs-instruments-4-tme",
 "axs-instruments-dclk",
 "axs-instruments-drm",
@@ -5383,6 +5384,10 @@
 "v1_9_2",
 "v1_9_3",
 "v1_9_4"
+],
+"audota-ave-100/ave100-midiplusplus": [
+"4",
+"5"
 ],
 "axs-instruments-4-tme/4-tme-flasher": [
 "v16.0 beta"
@@ -22839,6 +22844,9 @@
 ],
 "music-thing-workshop-computer/44-birds": [
 "0.5.0"
+],
+"music-thing-workshop-computer/444-scierie": [
+"1.0.0"
 ],
 "music-thing-workshop-computer/45-bends": [
 "1.0.0"

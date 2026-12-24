@@ -59,6 +59,18 @@
    "entries": [
     "Waldorf M Tallent Edition"
    ]
+  },
+  {
+   "id": "audota-ave-100",
+   "name": "Audota AVE-100",
+   "manufacturer": "Audota",
+   "manufacturer_slug": "audota",
+   "url": "https://altstrument.org/devices/audota-ave-100",
+   "category": "pedal",
+   "tagline": "Vocal effects box with auto-tune, harmony, echo, reverb and a looper",
+   "entries": [
+    "AVE-100 MIDI++"
+   ]
   }
  ],
  "entries": [
@@ -3612,6 +3624,47 @@
    "summary": "Simplified mixer and performance layer for the Zynthian V5, on its touchscreen and as a phone web page, with effects, looping, live vocal processing, backing textures and a Mixxx DJ desk. German interface.",
    "latest": "main @ 381e8dd",
    "first_release": "2026-12-23",
+   "new_in_catalog": false
+  },
+  {
+   "id": "music-thing-workshop-computer/444-scierie",
+   "name": "Scierie",
+   "url": "https://altstrument.org/firmware/music-thing-workshop-computer/444-scierie",
+   "kind": "firmware",
+   "status": "active",
+   "quality": "established",
+   "brick_risk": false,
+   "tags": [
+    "synthesizer",
+    "polyphonic",
+    "midi",
+    "oscillator",
+    "braids",
+    "cv",
+    "aftertouch",
+    "cards"
+   ],
+   "devices": [
+    {
+     "id": "music-thing-workshop-computer",
+     "name": "Music Thing Modular Workshop System Computer",
+     "manufacturer": "Music Thing Modular",
+     "manufacturer_slug": "music-thing-modular",
+     "url": "https://altstrument.org/devices/music-thing-workshop-computer",
+     "category": "eurorack",
+     "image": {
+      "src": "/images/devices/music-thing-workshop-computer.jpg",
+      "style": "photo",
+      "credit": "Music Thing Modular",
+      "license": "manufacturer product image",
+      "source_url": "https://www.musicthing.co.uk/workshopsystem/"
+     },
+     "role": "device"
+    }
+   ],
+   "summary": "Four-voice polyphonic MIDI synthesizer for Workshop System Computer.",
+   "latest": "1.0.0",
+   "first_release": "2026-12-24",
    "new_in_catalog": false
   }
  ],
