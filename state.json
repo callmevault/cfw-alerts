@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"5c75ad52bcb195d9d4789f784032ed4c\"",
+"catalog_etag": "W/\"523aa4d39ac93aca6cfaa641f163b09a\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -25036,7 +25036,8 @@
 "v1.7.1",
 "v1.7.2",
 "v1.8.0",
-"v1.8.1"
+"v1.8.1",
+"v2.0.0"
 ],
 "sonicware-smpltrek/enaga": [
 "0.1.0",

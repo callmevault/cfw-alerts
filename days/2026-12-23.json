@@ -10865,6 +10865,51 @@
      "notes": "Git tag; no GitHub release page. Points at the same commit as vangelis-2612.1, so the repository has no change between the two."
     }
    ]
+  },
+  {
+   "id": "sonicware-smpltrek/easydaw",
+   "name": "EasyDAW",
+   "url": "https://altstrument.org/firmware/sonicware-smpltrek/easydaw",
+   "kind": "firmware",
+   "status": "active",
+   "quality": "rising",
+   "brick_risk": false,
+   "tags": [
+    "groovebox",
+    "sequencer",
+    "beginner",
+    "synth-engine",
+    "sampler",
+    "looper",
+    "fx",
+    "cpp"
+   ],
+   "devices": [
+    {
+     "id": "sonicware-smpltrek",
+     "name": "Sonicware SmplTrek",
+     "manufacturer": "Sonicware",
+     "manufacturer_slug": "sonicware",
+     "url": "https://altstrument.org/devices/sonicware-smpltrek",
+     "category": "sampler",
+     "image": {
+      "src": "/images/devices/sonicware-smpltrek.webp",
+      "style": "photo",
+      "credit": "Sonicware",
+      "license": "manufacturer product image",
+      "source_url": "https://sonicware.jp/pages/smpltrek"
+     },
+     "role": "device"
+    }
+   ],
+   "releases": [
+    {
+     "version": "v2.0.0",
+     "date": "2026-12-23",
+     "url": "https://github.com/komak1983/easydaw/releases/tag/v2.0.0",
+     "notes": "Reworks the instruments and distortions, and adds layers in the looper, time stretch, pitch shift, export of one WAV per track, longer song automation, an English manual and a version to try in the browser."
+    }
+   ]
   }
  ],
  "untagged_updates": 55,
