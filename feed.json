@@ -2,7 +2,7 @@
  "version": 1,
  "title": "CFW digest",
  "description": "New custom firmware, tools and releases for music hardware, from the altstrument.org catalog.",
- "updated": "2026-12-24T23:48:01Z",
+ "updated": "2026-12-25T02:47:56Z",
  "source": {
   "name": "altstrument.org",
   "url": "https://altstrument.org",
@@ -3716,6 +3716,52 @@
      "summary": "Four-voice polyphonic MIDI synthesizer for Workshop System Computer.",
      "latest": "1.0.0",
      "first_release": "2026-12-24",
+     "new_in_catalog": false
+    },
+    {
+     "id": "m5stack-cardputer/clackputer",
+     "name": "Clackputer",
+     "url": "https://altstrument.org/firmware/m5stack-cardputer/clackputer",
+     "kind": "firmware",
+     "status": "active",
+     "quality": "rising",
+     "brick_risk": false,
+     "tags": [
+      "looper",
+      "drums",
+      "percussion",
+      "samples",
+      "performance",
+      "fx",
+      "filter",
+      "delay",
+      "reverb",
+      "usb-midi",
+      "midi",
+      "esp32-s3",
+      "web"
+     ],
+     "devices": [
+      {
+       "id": "m5stack-cardputer",
+       "name": "M5Stack Cardputer",
+       "manufacturer": "M5Stack",
+       "manufacturer_slug": "m5stack",
+       "url": "https://altstrument.org/devices/m5stack-cardputer",
+       "category": "handheld",
+       "image": {
+        "src": "/images/devices/m5stack-cardputer.jpg",
+        "style": "photo",
+        "credit": "M5Stack",
+        "license": "manufacturer product image",
+        "source_url": "https://shop.m5stack.com/products/m5stack-cardputer-adv-version-esp32-s3"
+       },
+       "role": "device"
+      }
+     ],
+     "summary": "Percussion instrument for the Cardputer-ADV that plays 55 recorded keys, buttons and latches from its keyboard into eight overdubbed loops, each with its own volume, filter, resonator and effect sends, plus master effec…",
+     "latest": "v0.1.0",
+     "first_release": "2026-12-25",
      "new_in_catalog": false
     }
    ],

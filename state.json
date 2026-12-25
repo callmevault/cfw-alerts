@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"7a0d06f9484c8012089df6cfca8d3a12\"",
+"catalog_etag": "W/\"73086e7023e81ec9356700e7babc0b5b\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -22025,6 +22025,9 @@
 "main @ a264c4e",
 "main @ ca008c7",
 "main @ db7768e"
+],
+"m5stack-cardputer/clackputer": [
+"v0.1.0"
 ],
 "m5stack-cardputer/cps": [
 "v1.0"
