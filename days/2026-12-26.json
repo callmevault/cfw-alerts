@@ -19,6 +19,18 @@
    "entries": [
     "BluemchenCsound"
    ]
+  },
+  {
+   "id": "isla-kordbot",
+   "name": "ISLA Electronics KordBot",
+   "manufacturer": "ISLA Electronics",
+   "manufacturer_slug": "isla-electronics",
+   "url": "https://altstrument.org/devices/isla-kordbot",
+   "category": "controller",
+   "tagline": "chord, arpeggiator and sequencer controller for MIDI",
+   "entries": [
+    "disk0rd"
+   ]
   }
  ],
  "entries": [

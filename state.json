@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"8e8fa0d18e94db07c3bd59f2c7043cf3\"",
+"catalog_etag": "W/\"c0abc63f589c9fd57c1a904e448b0a10\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -206,6 +206,7 @@
 "ik-multimedia-tonex-one",
 "intellijel-sealegs",
 "irijule-theoryboard-thy333",
+"isla-kordbot",
 "jamjum-jk-25",
 "jbl-bandbox",
 "kawai-k1",
@@ -9198,6 +9199,9 @@
 "2.7",
 "2.8",
 "2.9"
+],
+"isla-kordbot/disk0rd": [
+"1.0"
 ],
 "jamjum-jk-25/kusuite-linux": [
 "v1.0.0"
@@ -27245,9 +27249,6 @@
 ],
 "synthstrom-deluge/deluge-toolkit": [
 "master @ 315ecb2"
-],
-"synthstrom-deluge/deluge-tune-crafter": [
-"main @ 93642fb"
 ],
 "synthstrom-deluge/delugehub": [
 "v2.2.1",

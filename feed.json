@@ -2,7 +2,7 @@
  "version": 1,
  "title": "CFW digest",
  "description": "New custom firmware, tools and releases for music hardware, from the altstrument.org catalog.",
- "updated": "2026-12-26T20:30:13Z",
+ "updated": "2026-12-27T01:58:13Z",
  "source": {
   "name": "altstrument.org",
   "url": "https://altstrument.org",
@@ -71,6 +71,18 @@
      "tagline": "Open-source 4HP Eurorack module built around the Electrosmith Daisy Seed",
      "entries": [
       "BluemchenCsound"
+     ]
+    },
+    {
+     "id": "isla-kordbot",
+     "name": "ISLA Electronics KordBot",
+     "manufacturer": "ISLA Electronics",
+     "manufacturer_slug": "isla-electronics",
+     "url": "https://altstrument.org/devices/isla-kordbot",
+     "category": "controller",
+     "tagline": "chord, arpeggiator and sequencer controller for MIDI",
+     "entries": [
+      "disk0rd"
      ]
     }
    ],
