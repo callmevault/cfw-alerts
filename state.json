@@ -1,5 +1,5 @@
 {
-"catalog_etag": "W/\"ed67698f607acd560d7be99cee112202\"",
+"catalog_etag": "W/\"18ec7c55ff58d60358b3d616c4f736e0\"",
 "devices": [
 "00-modular-cloct",
 "1010music-bento",
@@ -17005,7 +17005,8 @@
 "3.1"
 ],
 "m-vave-fm-1/frank": [
-"1.3"
+"1.3",
+"1.4"
 ],
 "m-vave-fm-1/frankenlucca-studio": [
 "v2.5.0",
@@ -18195,7 +18196,8 @@
 "0.9"
 ],
 "m-vave-fm-1/kb-fm1": [
-"1.0"
+"1.0",
+"v1.4"
 ],
 "m-vave-fm-1/keeptime": [
 "0.8"
@@ -24047,7 +24049,8 @@
 "v2"
 ],
 "m-vave-fm-1/wren": [
-"1.0"
+"1.0",
+"1.1"
 ],
 "m-vave-fm-1/wt-lab": [
 "1.0.0"

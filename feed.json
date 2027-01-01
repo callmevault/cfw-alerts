@@ -2,7 +2,7 @@
  "version": 1,
  "title": "CFW digest",
  "description": "New custom firmware, tools and releases for music hardware, from the altstrument.org catalog.",
- "updated": "2026-12-31T22:18:26Z",
+ "updated": "2027-01-01T00:57:23Z",
  "source": {
   "name": "altstrument.org",
   "url": "https://altstrument.org",
@@ -10841,6 +10841,138 @@
        "date": "2026-12-30",
        "url": "https://github.com/sneak-thief/A-Series/releases/tag/v0.7.14",
        "notes": "A bank edit in the editor now overrides sample settings without altering the samples."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/frank",
+     "name": "Frank × FM-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/frank",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "drum-machine",
+      "drums",
+      "generative",
+      "fx",
+      "midi",
+      "usb-midi",
+      "ble-midi",
+      "usb-audio"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       },
+       "role": "device"
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.4",
+       "date": "2026-12-31",
+       "url": "https://github.com/samplefound/frank-fm1/releases/tag/v1.4",
+       "notes": "Pressing SEL twice starts over with a random groove and cleared settings, keeping kits and tempo. The firmware has an identity number of its own instead of FM1 Open V14's."
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/kb-fm1",
+     "name": "KB × FM-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/kb-fm1",
+     "kind": "tool",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "web",
+      "web-midi",
+      "kit-builder",
+      "samples",
+      "sample-transfer",
+      "drums"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       },
+       "role": "device"
+      }
+     ],
+     "releases": [
+      {
+       "version": "v1.4",
+       "date": "2026-12-31",
+       "url": "https://github.com/samplefound/frank-fm1/releases/tag/v1.4",
+       "notes": null
+      }
+     ]
+    },
+    {
+     "id": "m-vave-fm-1/wren",
+     "name": "Wren × FM-1",
+     "url": "https://altstrument.org/firmware/m-vave-fm-1/wren",
+     "kind": "firmware",
+     "status": "active",
+     "quality": null,
+     "brick_risk": false,
+     "tags": [
+      "controller",
+      "chords",
+      "arpeggiator",
+      "midi",
+      "ble-midi",
+      "usb-midi",
+      "performance"
+     ],
+     "devices": [
+      {
+       "id": "m-vave-fm-1",
+       "name": "M-VAVE FM-1",
+       "manufacturer": "M-VAVE",
+       "manufacturer_slug": "m-vave",
+       "url": "https://altstrument.org/devices/m-vave-fm-1",
+       "category": "synth",
+       "image": {
+        "src": "/images/devices/m-vave-fm-1.webp",
+        "style": "photo",
+        "credit": "M-VAVE",
+        "license": "manufacturer product image",
+        "source_url": "https://www.m-vave.com/product.html?id=fm-1"
+       },
+       "role": "device"
+      }
+     ],
+     "releases": [
+      {
+       "version": "1.1",
+       "date": "2026-12-31",
+       "url": "https://github.com/samplefound/wren-fm1/releases/tag/v1.1",
+       "notes": null
       }
      ]
     }
